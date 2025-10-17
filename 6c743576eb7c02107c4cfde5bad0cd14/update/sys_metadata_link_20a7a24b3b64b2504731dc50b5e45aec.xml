@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>2b35be10eb8ece107c4cfde5bad0cd04</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;&#13;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;&#13;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;&#13;
+		.info-hint {&#13;
+			padding: 15px 15px 15px 45px;&#13;
+			margin: 20px 0;&#13;
+			width: 100%;&#13;
+			color: rgba(0, 0, 0, 0.8);&#13;
+			background-color: #f5f7f9;&#13;
+			border-left: 5px solid #307f98;&#13;
+			background-image: url(i.svg);&#13;
+			background-position: 10px center;&#13;
+			border-radius: 4px;&#13;
+			background-repeat: no-repeat;&#13;
+			background-size: 18px;&#13;
+		}&#13;
+&#13;
+		figure {&#13;
+			margin: 10px 0;&#13;
+			width: fit-content;&#13;
+		}&#13;
+		&#13;
+		h1 {&#13;
+			font-size: 1.7em;&#13;
+    		line-height: 2em;&#13;
+		}&#13;
+&#13;
+		h1 img{&#13;
+			width: 24px;&#13;
+    		margin-right: 9px;&#13;
+		}&#13;
+&#13;
+		img {&#13;
+			max-width:98%;&#13;
+		}&#13;
+&#13;
+		figcaption{&#13;
+			font-size: 0.7rem;&#13;
+			text-align:center;&#13;
+			opacity:0.7;&#13;
+			margin-top: -10px;&#13;
+		}&#13;
+&#13;
+		code {&#13;
+			background-color: #e5e5e5;&#13;
+			color: #181826;&#13;
+		}&#13;
+&#13;
+		&lt;/style&gt;&#13;
+&lt;h1 id="exclusivesponsorofknowledge2024labinstances"&gt;&lt;img src="0.svg" alt="emoji"&gt;SN Utils Lab - the nullEdge edition&lt;/h1&gt;&#13;
+&#13;
+&lt;p&gt;To celebrate the nullEdge's conference, this is a special edition of the K24 SN Utils lab. During the 30 minute session it is not possible to touch everything, so you can install this guide on your &lt;strong&gt;PDI&lt;/strong&gt; and explore the features at your own pace, using this in instance labguide&lt;/p&gt;&#13;
+&lt;p&gt;Note: Not everything has been updated, like the certification you can generate when you complete the session ]]&gt;😎&lt;![CDATA[. In this version the sharing of progress is disabled, &lt;a href="/nav_to.do?uri=sys_script.do?sys_id=ecdd0384eb7942107c4cfde5bad0cd42" target="_blank"&gt;via this BR.&lt;/a&gt;&lt;/p&gt;&#13;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab0/nullEdge.jpg" width="60%" alt="theNullEdge"&gt;&#13;
+&lt;figcaption&gt; &#13;
+&lt;p&gt;the nullEdge&lt;/p&gt;&#13;
+&lt;/figcaption&gt;&#13;
+&lt;/figure&gt;]]&gt;&lt;/content&gt;&#13;
+        &lt;emoji/&gt;&#13;
+        &lt;feedback/&gt;&#13;
+        &lt;order&gt;0&lt;/order&gt;&#13;
+        &lt;parent/&gt;&#13;
+        &lt;request_feedback&gt;false&lt;/request_feedback&gt;&#13;
+        &lt;score_knowledge/&gt;&#13;
+        &lt;score_value/&gt;&#13;
+        &lt;snippet/&gt;&#13;
+        &lt;state&gt;new&lt;/state&gt;&#13;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;&#13;
+        &lt;sys_created_on&gt;2024-05-04 22:23:36&lt;/sys_created_on&gt;&#13;
+        &lt;sys_id&gt;2b35be10eb8ece107c4cfde5bad0cd04&lt;/sys_id&gt;&#13;
+        &lt;sys_mod_count&gt;15&lt;/sys_mod_count&gt;&#13;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;&#13;
+        &lt;sys_updated_on&gt;2025-10-17 10:26:20&lt;/sys_updated_on&gt;&#13;
+        &lt;title&gt;the nullEdge special edition&lt;/title&gt;&#13;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;&#13;
+&lt;/record_update&gt;&#13;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>20a7a24b3b64b2504731dc50b5e45aec</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>the NullEdge special edition</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_20a7a24b3b64b2504731dc50b5e45aec</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 10:27:57</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

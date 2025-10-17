@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>d845f250eb8ece107c4cfde5bad0cd61</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+		
+		&lt;h1 id="201lists"&gt;&lt;img src="200.svg" alt="emoji" /&gt;2.01 Lists&lt;/h1&gt;
+&lt;p&gt;As you usually open a list, before you open a form, let's explore lists first.&lt;br&gt;Note that most of these features are also applicable to related and embedded lists on a form.&lt;/p&gt;
+&lt;p&gt;For this part, we will explore the list of incidents. &lt;br&gt;Although the next lab will be dedicated to slash commands, let start using them and use slash command: &lt;code&gt;/incident&lt;/code&gt; to navigate to the incident table.&lt;/p&gt;
+&lt;p&gt;You can best trigger slash commands via shortcut CTRL-/, ALT-/ or CMD-/&lt;/p&gt;
+&lt;h3 id="vieweditencodedquery"&gt;View / Edit Encoded Query&lt;/h3&gt;
+&lt;p&gt;When the list is opened: double-click in the whitespace of the breadcrumb (1). You will see the current encoded query of the list. Probably only the current order.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab201/listeq1.png" alt="List Encoded Query Edit"&gt;&lt;figcaption&gt;&lt;p&gt;List view edit encoded query&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Now copy the following encoded query:&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;caller_id.nameSTARTSWITHfred^caller_id=5137153cc611227c000bbd1bd8cd2005^priority=1^state=3^ORDERBYDESCnumber&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Replace the order condition by pasting the encoded query and hit OK. The encoded query is applied, and the list should look something like below.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab201/listeq2.png" alt="List Encoded Query Applied"&gt;&lt;figcaption&gt;&lt;p&gt;List encoded query applied&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;The use-case for this is when you find an encoded query, you can easily test it. The other way around works as well. You can prepare an encoded query in the list, then copy it to use it where you need it. For example, in a script or condition field.&lt;/p&gt;
+&lt;h3 id="expandingcomplexfilter"&gt;Expanding complex filter&lt;/h3&gt;
+&lt;p&gt;We probably all love the search bar below the field names, but if you have a Or condition or other complex conditions, that may not  show.&lt;/p&gt;
+&lt;p&gt;Try for example by applying this encoded query (Yes, we are building on our previous learning!)&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;category=inquiry^ORcategory=software^ORDERBYDESCnumber&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;You will note that the search bar is invisible and the icon (1) to show the bar is disabled. This makes it harder to expand your condition. For that reason, SN Utils has added  an icon behind each field name. Clicking it adds and condition for that field. Take note of the hint in the popover&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab201/listconditionadvanced1.png" alt="Searchbar hidden, icon added"&gt;&lt;figcaption&gt;&lt;p&gt;Search bar hidden, icon added&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;After clicking the icon after Caller (1), note the filter gets pinned (2) and a placeholder for the Caller.name is added that can now be easily adjusted (3). Selecting and dot walking to create below filter would be harder (4).&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab201/listconditionadvanced2.png" alt="Quick add advanced filter condition"&gt;&lt;figcaption&gt;&lt;p&gt;Quick add advanced filter condition&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;div class="info-hint"&gt;
+Wherever possible SN Utils features reveal themselves with the prefix \[SN Utils] They will either be in the label or in the title when hovering over an icon or element. See the example in the first screenshot in this paragraph. The hover titles may have some clues, read them!
+&lt;/div&gt;
+&lt;h3 id="quickaddfields"&gt;Quick add fields&lt;/h3&gt;
+&lt;p&gt;As an admin or developer, you often want to know who and when a record was edited or created and by whom. This goes for both task records and metadata. Often these fields are not on the OOB List.&lt;/p&gt;
+&lt;p&gt;For this example, navigate to &lt;code&gt;/sys_alias&lt;/code&gt; &lt;br&gt;You will see below list, without any date or user information, neither the application scope is visible.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab201/quickadd1.png" alt="List before quick add"&gt;&lt;figcaption&gt;&lt;p&gt;List before quick add&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;To fix this, click on the added "Insert button". You will quickly see the column being added via the modal and reload the list. This saves clicking around in the list and reduced the task to one simple click!&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab201/quickadd2.png" alt="List after quick add"&gt;&lt;figcaption&gt;&lt;p&gt;List after quick add&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Once all the fields are added, the on click button no longer shows. The fields that will be added are configurable in the settings tab of the popup of the browser.&lt;/p&gt;
+&lt;div class="info-hint"&gt;
+Look for the hint in the tooltip, doing a CTRL-Click on the icon will add the Sys ID column as the first column on your list.
+&lt;/div&gt;
+&lt;h3 id="copycellsandcopycolumn"&gt;Copycells and Copycolumn&lt;/h3&gt;
+&lt;p&gt;Copycells is a function that is triggered by slash command &lt;code&gt;/copycells&lt;/code&gt;. The steps are as follows:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Select one or more cells in the caller list&lt;/li&gt;
+&lt;li&gt;Execute the &lt;code&gt;/copycells&lt;/code&gt; slash command, this copies the text of the selected cells.&lt;/li&gt;
+&lt;li&gt;Go to an empty Excel (or text) file and paste the values there, did it work?&lt;/li&gt;
+&lt;li&gt;Execute the &lt;code&gt;/copycells -s&lt;/code&gt; slash command. With the -s option, instead of the text the sys_id's are copied command separated, so you can use them in a script. Check this by pasting your clipboard somewhere&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;The &lt;code&gt;/copycolumn&lt;/code&gt; command does the same, the difference is that it copies all values in the column, even if there is only one record selected.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab201/copycells.png" alt="copycells"&gt;&lt;figcaption&gt;&lt;p&gt;Copycells&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3 id="linkifylists"&gt;Linkify Lists&lt;/h3&gt;
+&lt;p&gt;In tables like &lt;code&gt;/sys_update_xml&lt;/code&gt; SN Utils will try to generate links to the target record from the list.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab201/listlinks.png" alt="Links added to list"&gt;&lt;figcaption&gt;&lt;p&gt;Links added to list&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;In the above screenshot, you see that the name column is clickable (1). Exception is when the record is deleted (2). Note, this will not work when Name is the first column in your list.&lt;br&gt;With this, you can direct navigate to the target record, without opening the update record.&lt;br&gt;Something similar happens in log messages. When a table.sys_id pattern is found, it will create a link to that record. You can try slash command &lt;code&gt;/log .script&lt;/code&gt; to check if you see one.&amp;#x20;&lt;/p&gt;
+&lt;h3 id="technicalnamesbasics"&gt;Technical Names Basics&lt;/h3&gt;
+&lt;p&gt;Technical names is a popular feature. It does different things in different contexts, for this section we will obviously focus on what it does in lists.&lt;/p&gt;
+&lt;p&gt;The function Technical Names can be toggled via one of the following ways.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Slash command &lt;code&gt;/tn&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Double-click whitespace, i.e. below the list that doesn't have other click action&lt;/li&gt;
+&lt;li&gt;On page load via a checkbox in the settings tab of the popup&lt;/li&gt;
+&lt;li&gt;Via built in extension shortcut, default CTRL/CMD-2&lt;/li&gt;
+&lt;li&gt;InstanceTag play button (▸) click (later, more on this)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In the below screenshot, the Technical Names function is executed via slash command &lt;code&gt;/tn&lt;/code&gt; The following is added&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;The table name behind the Table label&lt;/li&gt;
+&lt;li&gt;Field name behind the Field label. Note this makes it easy to identify dot walked fields.&lt;/li&gt;
+&lt;li&gt;Same for Field names in lists&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;When done, run the &lt;code&gt;/tn&lt;/code&gt; command again. The added elements should disappear.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab201/tnlist.png" alt="Technical Names for Lists"&gt;&lt;figcaption&gt;&lt;p&gt;Technical Names for Lists&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3 id="technicalnamesadvancedfeatures"&gt;Technical Names Advanced features&lt;/h3&gt;
+&lt;p&gt;Technical Names can unlock a few less trivial functions, when in the personalize list columns modal. From the incident list, open the modal with the OOB cog icon.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;(Re)trigger the /tn function, you can also do this via a whitespace double-click. This makes the popup larger.&lt;/li&gt;
+&lt;li&gt;If there are 20 or more options in the available columns, a filter will be shown, to narrow down your result.&amp;#x20;&lt;/li&gt;
+&lt;li&gt;Another option is adding dot walked fields to your personalized column&lt;/li&gt;
+&lt;li&gt;You can start by clicking the caller field on the right side&lt;/li&gt;
+&lt;li&gt;This will prefill the input below with &lt;code&gt;caller_id.&lt;/code&gt; to add the Manager field type fill in &lt;code&gt;caller_id.manager&lt;/code&gt; and &lt;strong&gt;confirm with Enter&lt;/strong&gt;, place the field behind Caller&lt;/li&gt;
+&lt;li&gt;Another thing you can do is add the Sys ID column by clicking the link above the select&lt;/li&gt;
+&lt;li&gt;Confirm your changes and review the sesult&lt;/li&gt;
+&lt;/ol&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab201/tnlistadvanced.png" alt="List popup"&gt;&lt;figcaption&gt;&lt;p&gt;List popup&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;div class="info-hint"&gt;
+With great power comes great responsibility. Don't go overboard with adding multilevel dot walk fields.
+&lt;/div&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji/&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;201&lt;/order&gt;
+        &lt;parent display_value="Lab 2 - List, Forms and other UIs"&gt;0045f250eb8ece107c4cfde5bad0cd61&lt;/parent&gt;
+        &lt;request_feedback&gt;true&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:39&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;d845f250eb8ece107c4cfde5bad0cd61&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;2.01 Lists&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:43</sys_created_on>
+        <sys_id>e0a7e24b3b64b2504731dc50b5e45a0c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>2.01 Lists</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_e0a7e24b3b64b2504731dc50b5e45a0c</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:43</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

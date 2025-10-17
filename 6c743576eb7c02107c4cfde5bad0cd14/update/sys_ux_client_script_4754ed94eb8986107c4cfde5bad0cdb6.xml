@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes>18fb4fb0ebcd0a107c4cfde5bad0cdfe</includes>
+        <macroponent display_value="Default">9ba47c87eb7842107c4cfde5bad0cda1</macroponent>
+        <name>Button set state Click</name>
+        <preset/>
+        <required_translations>[
+    
+]</required_translations>
+        <script><![CDATA[/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api, event, helpers, imports}) {
+
+    let state = 'finished';
+    if (event.elementId == 'button_save')
+        state = 'in_progress';
+
+    const { global }  = imports['x_snc_sn_utils_cc2.GlobalObject']();
+    const feedback = addSlashes(api.state.feedback || "");
+
+    api.data.update_record_1.execute({
+        table: "x_snc_sn_utils_cc2_did_you_know",
+        recordId: api.state.treeRecord,
+        templateFields: `state=${state}^score_knowledge=${api.state.knowledge}^score_value=${api.state.value}^feedback=${feedback}`,
+        useSetDisplayValue: false
+    });
+
+    if (state == 'finished'){
+        global.location.hash = "";  
+        helpers.timing.setTimeout(()=>{
+            smoothScrollToTop(global.querySelectorShadowDom.querySelectorDeep('div.page.scroll-y'));
+        },800);
+    }
+    else 
+        api.data.lookup_record.refresh();
+    api.data.content_tree_2.refresh();
+
+    function addSlashes(str = '') {
+        // Escapes backslash (\), caret (^), double quotes ("), single quotes ('), newline (\n), and tab (\t)
+        return str.replace(/([\\^"'\n\t])/g, '\\$1');
+    }
+
+
+function smoothScrollToTop(element) {
+    const startPosition = element.scrollTop;
+    const change = -startPosition;
+    const duration = 1200; // milliseconds
+    let startTime = null;
+
+    function animation(currentTime) {
+        if (startTime === null) startTime = currentTime;
+        const timeElapsed = currentTime - startTime;
+        const next = easeInOutQuad(timeElapsed, startPosition, change, duration);
+        
+        element.scrollTop = next;
+        
+        if (timeElapsed < duration) global.requestAnimationFrame(animation);
+    }
+
+    function easeInOutQuad(t, b, c, d) {
+        t /= d/2;
+        if (t < 1) return c/2*t*t + b;
+        t--;
+        return -c/2 * (t*(t-2) - 1) + b;
+    }
+
+    global.requestAnimationFrame(animation);
+}
+
+    
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-03-15 23:36:10</sys_created_on>
+        <sys_id>4754ed94eb8986107c4cfde5bad0cdb6</sys_id>
+        <sys_mod_count>88</sys_mod_count>
+        <sys_name>Button set state Click</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_ux_client_script_4754ed94eb8986107c4cfde5bad0cdb6</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2024-04-28 23:05:58</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+</record_update>

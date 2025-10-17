@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>0d45f250eb8ece107c4cfde5bad0cd63</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+		
+		&lt;h1 id="204faviconbadgeandinstancetag"&gt;&lt;img src="200.svg" alt="emoji" /&gt;2.04 Favicon badge and InstanceTag&lt;/h1&gt;
+&lt;p&gt;InstanceTag and Favicon badge are instance wide UI enhancements that don't fit in the previous section. Let's unpack them.&lt;/p&gt;
+&lt;h3 id="faviconoverlay"&gt;Favicon overlay&lt;/h3&gt;
+&lt;p&gt;In the settings tab, there is a section to configure Favicon Badge. This is an overlay that will apply to all tabs of that specific instance. When you have multiple tabs and multiple instance open, this will help easily identify the instance.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab204/favicon.png" alt="Favicon badge"&gt;&lt;figcaption&gt;&lt;p&gt;Favicon badge&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Be aware of the following:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;In between the background color is a text field, &lt;strong&gt;without text the badge is not visible&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Use maximum of 3 characters&lt;/li&gt;
+&lt;li&gt;Via sliders, you can control the badge and font size&lt;/li&gt;
+&lt;li&gt;Be aware: A library (tinycon.js) is used for this, it has its limitations&lt;/li&gt;
+&lt;li&gt;In next screenshots, 3 samples are shown&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="instancetag"&gt;InstanceTag&lt;/h3&gt;
+&lt;p&gt;InstanceTag is a new feature, that shows a draggable tag. The goal of it is to quickly identify the instance you are on as well.&lt;/p&gt;
+&lt;p&gt;To use it, be sure the setting &lt;em&gt;Enable InstanceTag&lt;/em&gt; is enabled.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab204/instancetag.png" alt=""&gt;&lt;figcaption&gt;&lt;p&gt;InstanceTag and Favicon badge&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Let's break down what it is and does.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Once enabled in settings, it will auto show on any instance you visit&lt;/li&gt;
+&lt;li&gt;It will pick a default color, with some logic, based on the instance name.&lt;/li&gt;
+&lt;li&gt;Label will default to the instance name&lt;/li&gt;
+&lt;li&gt;⋮ This can be used as a handle to drag the InstanceTag along the left, bottom or right edge&lt;/li&gt;
+&lt;li&gt;⚙ Clicking this opens the settings side panel, a CTRL-Click or CMD-Click hides the tag on the current instance. To re-enable, use the side panel switch or use the slash command &lt;code&gt;/itt&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;▸ This is a configurable button, to run a slash command, it defaults to &lt;code&gt;/tn&lt;/code&gt; for click and &lt;code&gt;/vd&lt;/code&gt; for SHIFT-click&lt;/li&gt;
+&lt;li&gt;A label double click is also configurable, the default command is &lt;code&gt;/pop&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Note the settings in the side panel, to change the text, font size, color, and text.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="improvements"&gt;Improvements&lt;/h3&gt;
+&lt;p&gt;InstanceTag is a recent addition, I'm looking to improve it over time and integrate it with Favicon Badge&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Make it work in all browser, may move the settings to the normal popup (the side panel works different or is not supported in Safari and some Chromium browsers)&lt;/li&gt;
+&lt;li&gt;Integrate the Side panel and Favicon features in one UI&lt;/li&gt;
+&lt;li&gt;Look if positioning can be improved&lt;/li&gt;
+&lt;/ul&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji/&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;204&lt;/order&gt;
+        &lt;parent display_value="Lab 2 - List, Forms and other UIs"&gt;0045f250eb8ece107c4cfde5bad0cd61&lt;/parent&gt;
+        &lt;request_feedback&gt;true&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:42&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;0d45f250eb8ece107c4cfde5bad0cd63&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;2.04 Favicon badge and InstanceTag&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>dca7224b3b64b2504731dc50b5e45a82</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>2.04 Favicon badge and InstanceTag</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_dca7224b3b64b2504731dc50b5e45a82</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:42</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

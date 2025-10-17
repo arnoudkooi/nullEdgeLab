@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>4445f250eb8ece107c4cfde5bad0cd60</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+		
+		&lt;h1 id="104contextmenu"&gt;&lt;img src="100.svg" alt="emoji" /&gt;1.04 Context menu&lt;/h1&gt;
+&lt;p&gt;A short and sweet section dedicated to the context menu. It is easily overlooked.&lt;br&gt;It can be a handy way to execute functions or perform searches.&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab104/contextmenu.png" alt=""&gt;&lt;figcaption&gt;&lt;p&gt;Contextmenu to search&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;The items are context-aware, if you haven't selected text, you will not see items like Search and Code snippets.&lt;/p&gt;
+&lt;p&gt;Give it a look, the sections are:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Search / GoTo&lt;/strong&gt;: A series of handy searches like Instance Search and Code search or direct navigation to a table list. Will only show when you have text selected.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tools&lt;/strong&gt;: Popular functions like Toggle Technical names and Cancel Transactions&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Code / Worknote  Snippets&lt;/strong&gt;: A few starter snippets that can be used in scripts or work notes. These will only show when you are in a text field or input. (may not be accessible when a ServiceNow context menu is active.)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="info-hint"&gt;
+In the Custom slash commands lab, we will explore a way to add your own items to the context menu
+&lt;/div&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji/&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;104&lt;/order&gt;
+        &lt;parent display_value="Lab 1 - Getting started"&gt;6b35f250eb8ece107c4cfde5bad0cd5d&lt;/parent&gt;
+        &lt;request_feedback&gt;true&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:38&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;4445f250eb8ece107c4cfde5bad0cd60&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;1.04 Context menu&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>eca7a24b3b64b2504731dc50b5e45af0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1.04 Context menu</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_eca7a24b3b64b2504731dc50b5e45af0</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:42</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>ff35f250eb8ece107c4cfde5bad0cd5e</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+		
+		&lt;h1 id="102basicsettings"&gt;&lt;img src="100.svg" alt="emoji" /&gt;1.02 Basic settings&lt;/h1&gt;
+&lt;p&gt;Before getting into the actual details, there are a few things to do check.&lt;/p&gt;
+&lt;h3 id="reloadpageafterinstallingchangingsettings"&gt;Reload page after installing, changing settings&lt;/h3&gt;
+&lt;p&gt;If you have just installed SN Utils, be sure to reload the page. SN Utils can only do it's magic when it knows the current page context.&amp;#x20;&lt;/p&gt;
+&lt;div class="info-hint"&gt;
+Updates get automatically pushed. If SN utils stops working you may just have gotten an update. The remedy is usually to reload the page or restart the browser if that doesn't work.
+&lt;/div&gt;
+&lt;h3 id="pinthepopupicon"&gt;Pin the Popup Icon&lt;/h3&gt;
+&lt;p&gt;The Popup gives access to some handy functions as well as the settings that we will explore in depth later. It's easiest to have it always visible, by default it is not pinned after installing.&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab102/pin.png" alt="" width="171"&gt;&lt;figcaption&gt;&lt;p&gt;Pin the SN Utils Popup&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;It's easy to pin the popup after clicking the little puzzle piece. &lt;br&gt;Note that you can see the SN Utils &lt;em&gt;OnPrem&lt;/em&gt; Icon in the screenshot as well. This has a distinct (purple) Icon.&lt;/p&gt;
+&lt;h3 id="quicksettingsreview"&gt;&lt;strong&gt;Quick Settings Review&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;We will get into more details later, at this point, it is recommended to have a quick look at the settings tab in the popup.&amp;#x20;&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab102/settingstab.png" alt=""&gt;&lt;figcaption&gt;&lt;p&gt;Settings tab&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;Above are my preferred settings. Please use this for this lab. Especially, &lt;strong&gt;do not&lt;/strong&gt; enable the "Don't add UI elements" setting, as many enhancements will not appear in that case.&lt;/p&gt;
+&lt;h2 id="extensionsettingsandshortcuts"&gt;Extension settings and shortcuts&lt;/h2&gt;
+&lt;p&gt;No need to check out now, but be aware of the extension settings page. On Chrome accessible via chrome://extensions. Here you enable developer mode, that enables the Update button. Besides, you can control where the extension is allowed to run (Only for OnPrem version), as well as allow SN Utils in Incognito mode.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab102/extsettings.png" alt="Extension settings page"&gt;&lt;figcaption&gt;&lt;p&gt;Extension settings page&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;A limited set of built-in shortcuts can also be configured via page chrome://extensions/shortcuts&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab102/extshortcuts.png" alt="Extension Shortcuts"&gt;&lt;figcaption&gt;&lt;p&gt;Extension Shortcuts&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3 id="letsgo"&gt;Let's go!&lt;/h3&gt;
+&lt;p&gt;With this out of the way, we are now ready to get into the real features. See you in the next section!&lt;/p&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji/&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;102&lt;/order&gt;
+        &lt;parent display_value="Lab 1 - Getting started"&gt;6b35f250eb8ece107c4cfde5bad0cd5d&lt;/parent&gt;
+        &lt;request_feedback&gt;true&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:37&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;ff35f250eb8ece107c4cfde5bad0cd5e&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;1.02 Basic settings&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:43</sys_created_on>
+        <sys_id>e0a7e24b3b64b2504731dc50b5e45a11</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1.02 Basic settings</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_e0a7e24b3b64b2504731dc50b5e45a11</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:43</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

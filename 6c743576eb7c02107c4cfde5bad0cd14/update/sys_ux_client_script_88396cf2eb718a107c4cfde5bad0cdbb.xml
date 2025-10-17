@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Default">9ba47c87eb7842107c4cfde5bad0cda1</macroponent>
+        <name>Save User</name>
+        <preset/>
+        <required_translations>[
+    
+]</required_translations>
+        <script><![CDATA[/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api, event, helpers, imports}) {
+
+    //single script for 3 update secenario (2 input value change, 1 button click)
+    let templateFields = `first_name=${api.state.studentName.first_name}^last_name=${api.state.studentName.last_name}`;
+    let studentName = api.state.studentName;
+
+    if (event.elementId.includes("input")){
+        studentName[event.payload.name] = event.payload.value;
+        templateFields = `${event.payload.name}=${event.payload.value}`;
+        api.setState("studentName", studentName);
+    }
+
+    api.data.update_record_1.execute({
+        table: "sys_user",
+        recordId: api.context.session.user.sys_id,
+        templateFields: templateFields,
+        useSetDisplayValue: false
+    });
+
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-04-29 20:53:38</sys_created_on>
+        <sys_id>88396cf2eb718a107c4cfde5bad0cdbb</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name>Save User</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_ux_client_script_88396cf2eb718a107c4cfde5bad0cdbb</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2024-05-01 23:21:06</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+</record_update>

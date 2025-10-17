@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script_include">
+    <sys_ux_client_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <api_name>x_snc_sn_utils_cc2.GlobalObject</api_name>
+        <includes/>
+        <name>GlobalObject</name>
+        <required_translations>[
+    
+]</required_translations>
+        <script><![CDATA[function include({ imports }) {
+
+  let Function = function () { }.constructor;
+  let global = Function("return this")();
+
+  return { global };
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script_include</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-03-17 20:17:34</sys_created_on>
+        <sys_id>18fb4fb0ebcd0a107c4cfde5bad0cdfe</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>GlobalObject</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_ux_client_script_include_18fb4fb0ebcd0a107c4cfde5bad0cdfe</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2024-03-17 20:17:34</sys_updated_on>
+    </sys_ux_client_script_include>
+</record_update>

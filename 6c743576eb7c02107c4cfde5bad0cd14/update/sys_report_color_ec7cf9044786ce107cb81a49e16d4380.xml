@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report_color">
+    <sys_report_color action="INSERT_OR_UPDATE">
+        <color>#23C2CE</color>
+        <display>background-color:#23C2CE</display>
+        <name>#23C2CE</name>
+        <sys_class_name>sys_report_color</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-05-03 23:37:07</sys_created_on>
+        <sys_id>ec7cf9044786ce107cb81a49e16d4380</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>#23C2CE</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_report_color_ec7cf9044786ce107cb81a49e16d4380</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2024-05-03 23:37:07</sys_updated_on>
+        <themeable_color/>
+    </sys_report_color>
+</record_update>

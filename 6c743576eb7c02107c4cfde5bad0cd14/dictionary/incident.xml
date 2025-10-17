@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="email_client=true,hasWorkflow=true,live_feed=true,all_tables.query_hints=true" audit="true" db_object_id="c8c3db7cd08322105590fd9a5a77e7f4" extends="task" label="Incident" max_length="40" name="incident" text_index="true" type="collection">
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="Did you know" max_length="32" name="x_snc_sn_utils_cc2_did_you_know" reference="x_snc_sn_utils_cc2_did_you_know" type="reference"/>
+    </element>
+</database>

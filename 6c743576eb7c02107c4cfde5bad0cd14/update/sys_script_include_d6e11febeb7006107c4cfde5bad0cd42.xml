@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_snc_sn_utils_cc2.LabUtils</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>This Script Include is used for the lab, don't mess it up :)</description>
+        <mobile_callable>false</mobile_callable>
+        <name>LabUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[let LabUtils = Class.create();
+LabUtils.prototype = {
+    initialize: function() {}, //hi
+
+    getContentTree: function() {
+        let grDYK = new GlideRecord('x_snc_sn_utils_cc2_did_you_know');
+        grDYK.orderBy('order');
+        grDYK.query();
+        //
+        let items = [];
+        while (grDYK.next()) {
+            let scoreImage;
+            if (grDYK.getValue('score_knowledge') && grDYK.getValue('score_value'))
+                scoreImage = grDYK.getValue('score_knowledge') + grDYK.getValue('score_value') + ".png";
+            scoreImage = (scoreImage || "dots.svg");
+            let state = grDYK.getValue("state");
+            let presence = (state == "finished") ? "available" : "";
+            let icon = "ellipsis-h-outline";
+
+
+            let identifierProps = {
+                "type": "avatar",
+                "icon": scoreImage,
+                "presence": presence,
+                "hideTooltip": false,
+                "tooltipContent": "Knowledge score: " + (grDYK.getValue('score_knowledge') || "n/a") + "\nValue score: " + (grDYK.getValue('score_value') || "n/a") +
+                    "\nState: " + grDYK.getDisplayValue('state')
+            };
+
+            if (Number(grDYK.getValue('order')) % 100 == 0) identifierProps = {
+                "type": "avatar",
+                "presence": presence,
+                "imageSrc": Number(grDYK.getValue('order')) + ".svg"
+            };
+            items.push({
+                id: grDYK.getUniqueValue(),
+                label: grDYK.getValue('title'),
+                state: grDYK.getValue('state'),
+                order: parseInt(grDYK.getValue('order')),
+                request_feedback: grDYK.request_feedback,
+                parent: grDYK.getValue('parent'),
+                sentiment: grDYK.getValue('sentiment'),
+                identifierProps: identifierProps
+            });
+        }
+        return this._transformArrayToTree(items);
+    },
+
+
+    _transformArrayToTree: function(flatArray) {
+        const itemMap = {};
+
+        // Initialize items in the map at the parent level
+        flatArray.forEach(item => {
+            let groupSizeCount = 1;
+            let finishedGroupItemCount = +(item.state === "finished");
+            if (!itemMap[item.id]) {
+                itemMap[item.id] = {
+                    ...item,
+                    children: [],
+                    groupSizeCount: groupSizeCount, // Initialize groupSizeCount here
+                    finishedGroupItemCount: finishedGroupItemCount
+                };
+            }
+        });
+
+        //add the children
+        flatArray.forEach(item => {
+            if (item.parent) {
+                if (!itemMap[item.parent]) {
+                    itemMap[item.parent] = {
+                        children: [],
+                        groupSizeCount: 0,
+                        finishedGroupItemCount: 0
+                    };
+                }
+                // Add child to parent
+                itemMap[item.parent].children.push(itemMap[item.id]);
+
+                itemMap[item.parent].groupSizeCount += 1;
+                if (item.state === "finished") itemMap[item.parent].finishedGroupItemCount += 1;
+            }
+        });
+
+        let treeArray = flatArray.filter(item => item.parent === null).map(item => itemMap[item.id]);
+
+        treeArray.forEach(par => {
+            let color = (par.finishedGroupItemCount == par.groupSizeCount) ? "positive" : "low";
+            par.highlightedValueProps = [{
+                "label": par.finishedGroupItemCount + "/" + par.groupSizeCount,
+                "color": color,
+                "variant": "tertiary"
+            }]
+        });
+
+        return treeArray;
+
+    },
+
+    sendFeedBack: function(feedBackObject) {
+        try {
+            let r = new sn_ws.RESTMessageV2('x_snc_sn_utils_cc2.Feedback', 'POST');
+            r.setRequestBody(JSON.stringify(feedBackObject));
+
+            let response = r.execute();
+            let responseBody = response.getBody();
+            let httpStatus = response.getStatusCode();
+
+            gs.info(responseBody);
+        } catch (ex) {
+            var message = ex.message;
+            gs.info(ex.message);
+        }
+    },
+
+    getStatusObject: function() {
+        const minimumCompleted = 8;
+
+        //only one attatchment allowed, hackers, remove the attachment first to be able to create a new one
+        let grAttatch = new GlideRecord('sys_attachment');
+        grAttatch.addEncodedQuery("table_name=sys_user^table_sys_id=javascript:gs.getUserID()");
+        grAttatch.orderByDesc('sys_created_on');
+        grAttatch.setLimit(1);
+        grAttatch.query();
+        grAttatch.next();
+
+        let certificate = {
+            fileName: grAttatch.getDisplayValue(),
+            sysId: grAttatch.getUniqueValue() || ""
+        };
+
+        //check name later
+        var gsUser = new GlideRecord("sys_user");
+        gsUser.get(gs.getUserID());
+        let user = {
+            firstName: gsUser.getValue('first_name') || "",
+            lastName: gsUser.getValue('last_name') || ""
+        };
+
+        let gaStats = new GlideAggregate("x_snc_sn_utils_cc2_did_you_know");
+        gaStats.addEncodedQuery("request_feedback=true^state=finished^score_knowledgeISNOTEMPTY^score_valueISNOTEMPTY");
+        gaStats.addAggregate('COUNT');
+        gaStats.addAggregate('AVG', 'score_knowledge');
+        gaStats.addAggregate('AVG', 'score_value');
+        gaStats.groupBy('state');
+        gaStats.query();
+
+        gaStats.next();
+        let knowledge = Math.round(gaStats.getAggregate('AVG', 'score_knowledge') * 100) / 100;
+        let value = Math.round(gaStats.getAggregate('AVG', 'score_value') * 100) / 100;
+        let completedCount = Math.round(gaStats.getAggregate('COUNT'));
+
+        let knowledgeInt = Math.round(knowledge);
+        let valueInt = Math.round(value);
+        let lookup = {
+            "0": "Low",
+            "1": "Medium",
+            "2": "High",
+        };
+        let knowledgeStr = lookup[knowledgeInt];
+        let valueStr = lookup[valueInt];
+        let enoughCompleted = completedCount >= minimumCompleted;
+        let messageString = '';
+        if (!enoughCompleted) messageString = `Please provide rating and complete at least ${minimumCompleted} labs<br />`;
+        if (user.firstName == "System" || user.firstName.length < 2) messageString += `Please update your firstname<br />`;
+        if (user.lastName == "Administrator" || user.lastName.length < 2) messageString += `Please update your lastname<br />`;
+        if (certificate.fileName) messageString += `Your certificate is ready to view / download!<br />`;
+
+        let buttonEnabled = false;
+        if (!messageString) buttonEnabled = true;
+
+        let resultString = `
+        <style>
+            p {
+                font-size:12pt;
+
+            }
+        </style>
+        <p>You completed and rated <strong>${completedCount}</strong> sections so far.<br />
+	Your prior knowledge is <strong>${knowledgeStr}</strong> (${knowledge}/2)<br />
+	The value you perceive is <strong>${valueStr}</strong> (${value}/2)<br />
+    ${messageString}</p>`;
+
+
+        let result = {
+            user,
+            certificate,
+            completedCount,
+            minimumCompleted,
+            enoughCompleted,
+            knowledge,
+            knowledgeInt,
+            knowledgeStr,
+            value,
+            valueInt,
+            valueStr,
+            messageString,
+            resultString,
+            buttonEnabled
+        };
+        //gs.info(JSON.stringify(result, 2, 2));
+        return result;
+    },
+
+
+
+    type: 'LabUtils'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-03-13 23:32:16</sys_created_on>
+        <sys_id>d6e11febeb7006107c4cfde5bad0cd42</sys_id>
+        <sys_mod_count>95</sys_mod_count>
+        <sys_name>LabUtils</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_script_include_d6e11febeb7006107c4cfde5bad0cd42</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-06-26 22:27:12</sys_updated_on>
+    </sys_script_include>
+</record_update>

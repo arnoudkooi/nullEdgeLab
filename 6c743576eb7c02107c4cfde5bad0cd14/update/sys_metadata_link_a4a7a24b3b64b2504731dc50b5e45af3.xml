@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>4645f250eb8ece107c4cfde5bad0cd68</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+&lt;h1 id="lab4calltoaction"&gt;&lt;img src="400.svg" alt="emoji"&gt;Lab 4 - Call to action&lt;/h1&gt;
+&lt;p&gt;Not a lab but a call to action!&lt;/p&gt;
+&lt;p&gt;Follow the &lt;a href="https://www.linkedin.com/company/sn-utils" target="_blank" rel="noopener"&gt;LinkedIn SN Utils page&lt;/a&gt; for updates and tips.&lt;/p&gt;
+&lt;p&gt;If your experience is ⭐️⭐️⭐️⭐️⭐️, consider a &lt;a href="https://chromewebstore.google.com/detail/sn-utils-tools-for-servic/jgaodbdddndbaijmcljdbglhpdhnjobg/reviews" target="_blank" rel="noopener"&gt;Chrome Web Store review&lt;/a&gt;! Find the links to your store on &lt;a href="https://arnoudkooi.com" target="_blank" rel="noopener"&gt;arnoudkooi.com&lt;/a&gt; (this will soon be moved to &lt;a href="https://snutils.com" target="_blank" rel="noopener"&gt;snutils.com&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;If you have questions or want to interact, you will find the links on my site as well. I'd love to connect on &lt;a href="https://www.linkedin.com/in/arnoudkooi/" target="_blank" rel="noopener"&gt;LinkedIn&lt;/a&gt; (Feel free to share your experience with your network!), or chat via channel #snutils on &lt;a href="https://sndevs.com" target="_blank" rel="noopener"&gt;SN Devs Slack&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Now let's continue with the regular program and dive into sn-scriptsync!&lt;/p&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji&gt;&amp;amp;#x1F4E3; &lt;/emoji&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;400&lt;/order&gt;
+        &lt;parent/&gt;
+        &lt;request_feedback&gt;false&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:46&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;4645f250eb8ece107c4cfde5bad0cd68&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;8&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:55:46&lt;/sys_updated_on&gt;
+        &lt;title&gt;Lab 4 - Call to action&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>a4a7a24b3b64b2504731dc50b5e45af3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Lab 4 - Call to action</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_a4a7a24b3b64b2504731dc50b5e45af3</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:42</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

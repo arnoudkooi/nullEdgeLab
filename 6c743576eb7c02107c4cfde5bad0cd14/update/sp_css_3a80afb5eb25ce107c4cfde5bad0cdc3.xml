@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_css">
+    <sp_css action="INSERT_OR_UPDATE">
+        <css>.info-hint {
+	padding: 10px 10px 10px 45px;
+	margin: 20px 0;
+	width:100%;
+	background-color: #f5f7f9;
+	border-left: 5px solid #307f98;
+	background-image: url(i.svg);
+	background-position: 10px center;
+	border-radius: 4px;
+	background-repeat: no-repeat;
+	background-size: 24px;
+}
+
+.Vg {
+	color: #307f98;
+}
+
+figure {
+	margin: 10px 0;
+	width: fit-content;
+}
+
+img {
+	max-width: 98%;
+}
+
+figcaption {
+	font-size: 0.7rem;
+	text-align: center;
+	opacity: 0.7;
+	margin-top: -10px;
+}
+
+code {
+	background-color: #e5e5e5;
+}</css>
+        <name>labguide</name>
+        <sys_class_name>sp_css</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-04-14 20:53:30</sys_created_on>
+        <sys_id>3a80afb5eb25ce107c4cfde5bad0cdc3</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>labguide</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sp_css_3a80afb5eb25ce107c4cfde5bad0cdc3</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2024-04-14 20:58:39</sys_updated_on>
+        <turn_off_scss_compilation>false</turn_off_scss_compilation>
+    </sp_css>
+</record_update>

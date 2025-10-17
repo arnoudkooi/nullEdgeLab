@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>b945f250eb8ece107c4cfde5bad0cd67</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+		
+		&lt;h1 id="304customcommands"&gt;&lt;img src="300.svg" alt="emoji" /&gt;3.04 Custom commands&lt;/h1&gt;
+&lt;p&gt;Now that we have seen a lot of the built-in commands, let's see how we can create our own!&lt;/p&gt;
+&lt;h3 id="basiccustomcommand"&gt;Basic custom command&lt;/h3&gt;
+&lt;p&gt;We already used /incident to navigate to the incident table. Lets's see if we can simplify that with a custom command.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Open the &lt;code&gt;/incident -f&lt;/code&gt; table&amp;#x20;&lt;/li&gt;
+&lt;li&gt;Create a filter: &lt;code&gt;Number CONTAINS $0 Or Short Description CONTAINS $0&lt;/code&gt; and Run it&lt;/li&gt;
+&lt;li&gt;Click the updated column, be sure it is ordered Updated descending&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab304/customslash1.png" alt=""&gt;&lt;figcaption&gt;&lt;p&gt;Build this filter&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;ul&gt;
+&lt;li&gt;You will have no results, that is expected :)&lt;/li&gt;
+&lt;li&gt;Open the SN Utils popup (1) and go to the slash commands tab (2)&lt;/li&gt;
+&lt;li&gt;Click the prefill link (3)&lt;/li&gt;
+&lt;li&gt;The URL, Hint and Fields get prefilled. The Fields show the first 2 columns of your list view.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab304/customslash3.png" alt="(pre)filled custom slash commands" width="563"&gt;&lt;figcaption&gt;&lt;p&gt;(pre)filled custom slash commands&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;ul&gt;
+&lt;li&gt;Give the command the name inc (1)&lt;/li&gt;
+&lt;li&gt;Adjust the fields to number,short_description (2)&lt;/li&gt;
+&lt;li&gt;Check settings and click Save&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab304/customslash4.png" alt="New /inc command in action" width="375"&gt;&lt;figcaption&gt;&lt;p&gt;New /inc command in action&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;ul&gt;
+&lt;li&gt;As soon as you click save, notice the popup in the background&lt;/li&gt;
+&lt;li&gt;You can adjust the test command by adding ie. : &lt;code&gt;/inc sap&lt;/code&gt; and then \&lt;RightArrow&gt;&lt;/li&gt;
+&lt;li&gt;You will see the results. Note the number and short description field we had defined.&lt;/li&gt;
+&lt;li&gt;Also note the switches. You can apply these, as explained before.&lt;/li&gt;
+&lt;li&gt;You now can use this command across instances you work on!&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="generaltricks"&gt;General tricks&lt;/h3&gt;
+&lt;p&gt;Now that we have created our first custom command, let's go through some tips and tricks!&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab304/slashcommands7.png" alt="Slash commands settings tab" width="563"&gt;&lt;figcaption&gt;&lt;p&gt;Slash commands settings tab&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;ol&gt;
+&lt;li&gt;To get inspired, you can search existing slash commands. Clicking one of the results will fill that one. Not you can overwrite commands (except scripted ones).&lt;/li&gt;
+&lt;li&gt;In the URL field, you can use variables like listed below. A hidden trick is to start with the URL with a / This will always default to a new window. In the screenshot, the &lt;code&gt;/aes&lt;/code&gt; command will open in a new tab for that reason.&lt;/li&gt;
+&lt;li&gt;These are the variables you can use, use search (1) to see how they are used&lt;/li&gt;
+&lt;li&gt;The icon indicates it's a custom, built in or scripted commands. Scripted commands can not be overwritten&lt;/li&gt;
+&lt;li&gt;Custom commands can be deleted&lt;/li&gt;
+&lt;li&gt;If you set a low order (&amp;lt; 100), they will always appear on top of the list (not something I use myself)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id="overwritetargeturl"&gt;Overwrite target URL&lt;/h3&gt;
+&lt;p&gt;We used a lot of commands that filter records from a table. When we do an inline search, we open the record with matching Sys ID.&lt;br&gt;Sometimes we may want to open a different UI, so we want to overwrite the target URL. Lets see how that works!&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab304/slashcommands8.png" alt="Overwrite target URL slash command" width="563"&gt;&lt;figcaption&gt;&lt;p&gt;Overwrite target URL slash command&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;We'll take a look at the &lt;code&gt;/uibe&lt;/code&gt; command, with this we can immediately open the experience we want to edit, skipping start :)&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Because the URL contains &lt;code&gt;sysparm_query=&lt;/code&gt;, it is recognized as a table filtering command. The URL may seem intimidating, but it is just the default condition of the list in the UI Builder start page. Looking at the last part, note that it filters on the name or path, replacing $0 with the search string.&lt;/li&gt;
+&lt;li&gt;In the fields, the first two will be used to display in the popup. admin_panel.sys_id is a ditwalked field that will not be shown, but we need it in our Overwrite target URL&lt;/li&gt;
+&lt;li&gt;The fields we defined(2) can be used in the overwrite URL, next to $sysid, in this example we used  $admin_panel.sys_id to define the target URL&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Sounds more complex than it is?! Let's just run it:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Run command &lt;code&gt;/uibe util&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Hit enter, because of the overwrite the default behavior is to show results inline&lt;/li&gt;
+&lt;li&gt;Hover over the hyperlink (2) and notice the target URL matches what we defined, with the substituted Sys ID&lt;/li&gt;
+&lt;li&gt;Now, when we follow the link or hit the matching number, we will get straight to the UI Builder experience we want to be at!&lt;/li&gt;
+&lt;li&gt;In case you do want to open the classic list of results, hit CTRL-Enter or CMD-Enter&lt;/li&gt;
+&lt;li&gt;See the switches in the screenshot? Yep, you can use them here!&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab304/slashcommands9.png" alt="Beauty in action" width="375"&gt;&lt;figcaption&gt;&lt;p&gt;Beauty in action?&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;h3 id="contextmenu"&gt;Contextmenu&lt;/h3&gt;
+&lt;p&gt;A niche trick is adding contextmenu to the URL of a slash command. &lt;br&gt;Try it by adding #contextmenu to the docs command.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab304/contextmenusc1.png" alt="Add #contextmenu"&gt;&lt;figcaption&gt;&lt;p&gt;Add #contextmenu&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;After saving, we should be able to use this command in our context menu&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab304/contextmenusc2.png" alt="Use new context menu item"&gt;&lt;figcaption&gt;&lt;p&gt;Use new context menu item&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3 id="customswitches"&gt;Custom switches&lt;/h3&gt;
+&lt;p&gt;You can also define custom slash command switches. This is advanced, as it requires modifying JSON. Instructions found &lt;a href="https://www.arnoudkooi.com/switch/" target="_blank"&gt;here&lt;/a&gt;. The setting is found in the settings tab. Note that in this place you can also modify, copy and paste all your custom commands in the field above. Always make sure you don't mess up the JSON.&amp;#x20;&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab304/slashswitches.png" alt="Custom switches JSON"&gt;&lt;figcaption&gt;&lt;p&gt;Custom switches JSON&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji/&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;304&lt;/order&gt;
+        &lt;parent display_value="Lab 3 - Slash command"&gt;c545f250eb8ece107c4cfde5bad0cd64&lt;/parent&gt;
+        &lt;request_feedback&gt;true&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:46&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;b945f250eb8ece107c4cfde5bad0cd67&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;3.04 Custom commands&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>2ca7e24b3b64b2504731dc50b5e45a04</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>3.04 Custom commands</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_2ca7e24b3b64b2504731dc50b5e45a04</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:42</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

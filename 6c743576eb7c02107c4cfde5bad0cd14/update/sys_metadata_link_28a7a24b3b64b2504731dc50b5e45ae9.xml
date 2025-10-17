@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>2545f250eb8ece107c4cfde5bad0cd66</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+		
+		&lt;h1 id="302searchcommands"&gt;&lt;img src="300.svg" alt="emoji" /&gt;3.02 Search commands&lt;/h1&gt;
+&lt;p&gt;Now that we have learned how to get basics to get around your instance, let look at other utility commands.&lt;/p&gt;
+&lt;p&gt;In this lab, we will cover search commands, other than the ones already covered in the Lists and Forms section.&amp;#x20;&lt;/p&gt;
+&lt;h3 id="sys_idsysidsearch"&gt;/&lt;code&gt;&amp;lt;sys_id&amp;gt;&lt;/code&gt; Sys ID search&lt;/h3&gt;
+&lt;p&gt;Lets's start with a popular one. Often you may come across a Sys ID, but you don't know the table. For that situations, this command comes to the rescue&lt;/p&gt;
+&lt;p&gt;Give it a try with &lt;code&gt;/b9377c460b0131109dae8a8db777b295&lt;/code&gt;&amp;#x20;&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab302/slashsysid.png" alt="Sys ID Search"&gt;&lt;figcaption&gt;&lt;p&gt;Sys ID Search&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;The search is optimized to start with the most common base tables, like sys_metadata, users, task so it will find a match fast when it is found in such (extended) table&lt;/p&gt;
+&lt;p&gt;A few things to note&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;You can use &lt;code&gt;/&amp;lt;sys_id&amp;gt;&lt;/code&gt; or &lt;code&gt;/sysid &amp;lt;sys_id&amp;gt;&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;You can also paste in the Sys ID surrounded by quotes, like &lt;code&gt;/"sys_id"&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;This command requires admin role&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="info-hint"&gt;
+You can insert selected text by hitting \ &lt;br&gt;Search `sys_id`: 8f9484f2c3733010634cdb450a40ddc6 select the value and hit `\`&lt;br&gt;Note that the value should now be in the slashcommand
+&lt;/div&gt;
+&lt;h3 id="codesearchcodesearch"&gt;/code &lt;code&gt;&amp;lt;search&amp;gt;&lt;/code&gt; Code search&lt;/h3&gt;
+&lt;p&gt;SN Utils makes the code search API accessible via a slash command and a custom page to render the results.&lt;/p&gt;
+&lt;p&gt;Give it a try by searching for a string of your liking, for example:&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;/code changeutils&lt;/code&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab302/slashcodesearch.png" alt="Code search"&gt;&lt;figcaption&gt;&lt;p&gt;Code search&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Besides via the slash command, the code search can also be triggered via selected text and the extension context menu, as well as the Monaco editor context menu.&lt;/p&gt;
+&lt;h3 id="unifiedmenusearch"&gt;Unified menu search&lt;/h3&gt;
+&lt;p&gt;When slash commands find 3 or fewer commands, it switches to search the unified navigation, meaning all the menu's of Next Experience.&lt;br&gt;The difference is that SN Utils searches the entire menu hierarchy, and the order does not matter.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab302/slashnavigatorsearch.png" alt="Navigator search via slash command"&gt;&lt;figcaption&gt;&lt;p&gt;Navigator search via slash command&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Besides the target URL is searched, in below example the matches are done, based on &lt;strong&gt;ux&lt;/strong&gt; in the target table.&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab302/slashnavigatorsearch2.png" alt="Advanced matching" width="365"&gt;&lt;figcaption&gt;&lt;p&gt;Advanced matching&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;div class="info-hint"&gt;
+Keyboard navigation to the first ten results can be toggled by hititng the SHIFT key
+&lt;/div&gt;
+&lt;h3 id="globalsearch"&gt;Global search&lt;/h3&gt;
+&lt;p&gt;In the examples above, besides a navigator search, you can do an instance search by hitting enter.&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab302/slashsearch.png" alt="Search by Number" width="563"&gt;&lt;figcaption&gt;&lt;p&gt;Search by Number&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;Custom searches&lt;/p&gt;
+&lt;p&gt;There are a few custom searches, examples are:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;/spw&lt;/code&gt; Search for portal widgets and open in widget editor&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/uibe&lt;/code&gt; Search UI Builder Experiences and open the experience in UI Builder&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab302/slashuibe.png" alt="Direct open result with custom searches" width="563"&gt;&lt;figcaption&gt;&lt;p&gt;Direct open result with custom searches&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;It is possible to create your own commands like this as well!&lt;/p&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji/&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;302&lt;/order&gt;
+        &lt;parent display_value="Lab 3 - Slash command"&gt;c545f250eb8ece107c4cfde5bad0cd64&lt;/parent&gt;
+        &lt;request_feedback&gt;true&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:44&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;2545f250eb8ece107c4cfde5bad0cd66&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;3.02 Search commands&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>28a7a24b3b64b2504731dc50b5e45ae9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>3.02 Search commands</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_28a7a24b3b64b2504731dc50b5e45ae9</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:42</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

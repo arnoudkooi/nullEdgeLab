@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>d245f250eb8ece107c4cfde5bad0cdf3</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+		
+		&lt;h1 id="502widgets"&gt;&lt;img src="500.svg" alt="emoji" /&gt;5.02 Widgets&lt;/h1&gt;
+&lt;p&gt;There are some specific features related to Service Portal Widgets, that are not only useful but also cool to show off, so why not dedicate a specific section to it!&lt;/p&gt;
+&lt;h3 id="openandeditthewidget"&gt;Open and edit the Widget&lt;/h3&gt;
+&lt;p&gt;We would like to open the widget  &lt;em&gt;CreatorList&lt;/em&gt; in the widget editor. This is a clone of the Simple List widget. By now, the way to do that should be no surprise!&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;/spw creator&lt;/code&gt;&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab502/widget1.png" alt="" width="172"&gt;&lt;figcaption&gt;&lt;p&gt;Is there a different way?&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;Once the widget is open, you will see that SN Utils added a save button here as well, click it in and note multiple files in VS Code.&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab502/widget2.png" alt="sn-scriptsync button in widget editor" width="185"&gt;&lt;figcaption&gt;&lt;p&gt;sn-scriptsync button in widget editor&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;In VS Code see the following&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;A folder is created with the name of the widget, inside the sp_widget folder for that scope&lt;/li&gt;
+&lt;li&gt;All fields are created as a file, inside that folder. i.e. template.html is the HTML of the widget&lt;/li&gt;
+&lt;li&gt;A file _test_urls.txt is created, with sample URLs where the widget is rendered. You can add URLs to this, open that file.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab502/widget3.png" alt="Widget files in VS Code" width="188"&gt;&lt;figcaption&gt;&lt;p&gt;Widget files in VS Code&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;CTRL or CMD click the URL ending with:&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;/esc?id=creatorlist&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;You should see something like on left side of below screenshot&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab502/widget4.png" alt=""&gt;&lt;figcaption&gt;&lt;p&gt;CreatorList edit in action&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Now in VS code open the client_script.js field.&lt;/p&gt;
+&lt;p&gt;At line 5 change the line as below (original value = false)&lt;/p&gt;
+&lt;pre&gt;&lt;code class="javascript language-javascript"&gt;this.showFilter = true;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Now save the file, while you have the browser with the rendered list open. It should refresh the page and the view now shows the filter, like on the left side of the above screenshot.&lt;/p&gt;
+&lt;p&gt;So the takeaway is that you can develop widgets and see direct the results, just by hitting save.&lt;/p&gt;
+&lt;h3 id="editwidgetcss"&gt;Edit widget CSS&lt;/h3&gt;
+&lt;p&gt;Now open the css.scss file, make sure you have the browser and VS Code both visible. Edit some CSS, it will immediately update, without saving. Cool wright!&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab502/widget5.gif" alt="Instant updated CSS"&gt;&lt;figcaption&gt;&lt;p&gt;Instant updated CSS&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji/&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;502&lt;/order&gt;
+        &lt;parent display_value="Lab 5 - sn-scriptsync"&gt;0245f250eb8ece107c4cfde5bad0cd69&lt;/parent&gt;
+        &lt;request_feedback&gt;true&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:47&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;d245f250eb8ece107c4cfde5bad0cdf3&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;5.02 Widgets&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>e8a7e24b3b64b2504731dc50b5e45a09</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>5.02 Widgets</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_e8a7e24b3b64b2504731dc50b5e45a09</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:42</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

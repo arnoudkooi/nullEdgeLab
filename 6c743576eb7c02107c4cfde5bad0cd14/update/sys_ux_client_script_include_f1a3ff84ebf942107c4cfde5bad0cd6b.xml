@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script_include">
+    <sys_ux_client_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <api_name>x_snc_sn_utils_cc2.Calculations</api_name>
+        <includes/>
+        <name>Calculations</name>
+        <required_translations>[
+    
+]</required_translations>
+        <script><![CDATA[function include({ imports }) {
+
+
+    function calculateSentiment(api,sentiment = "",elementId) {
+
+        let sentimentArr = sentiment ? sentiment.split(',') : [];
+
+        if (elementId) { //only after a toggle button click
+            const index = sentimentArr.indexOf(elementId);
+            if (index === -1) sentimentArr.push(elementId);
+            else sentimentArr.splice(index, 1);
+        }
+
+        let scores = {
+            "knowledge": {
+                "new_to_me": 3,
+                "new_insights": 2,
+                "knew_it": 1,
+                "daily_driver": 0
+            },
+            "like": {
+                "nope": -1,
+                "not_for_me": 0,
+                "cool": 1,
+                "mind_blown": 2,
+                "better_then_ai": 3
+            }
+        };
+
+
+
+        // Calculate the total score by summing the values corresponding to each key
+        let knowledgeScore = sentimentArr.reduce(function (accumulator, currentKey) {
+            return accumulator + (scores.knowledge[currentKey] || 0);
+        }, 0);
+        let likeScore = sentimentArr.reduce(function (accumulator, currentKey) {
+            return accumulator + (scores.like[currentKey] || 0);
+        }, 0);
+       // debugger;
+        api.setState("score", { "knowledge": knowledgeScore, "like": likeScore });
+        api.setState("sentiment", sentimentArr.join(","));
+        console.log(sentimentArr);
+
+    }
+
+
+    return { calculateSentiment };
+
+
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script_include</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-04-21 22:02:51</sys_created_on>
+        <sys_id>f1a3ff84ebf942107c4cfde5bad0cd6b</sys_id>
+        <sys_mod_count>22</sys_mod_count>
+        <sys_name>Calculations</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_ux_client_script_include_f1a3ff84ebf942107c4cfde5bad0cd6b</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2024-04-23 00:03:18</sys_updated_on>
+    </sys_ux_client_script_include>
+</record_update>

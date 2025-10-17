@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>9145f250eb8ece107c4cfde5bad0cd65</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+		
+		&lt;h1 id="301gettingstarted"&gt;&lt;img src="300.svg" alt="emoji" /&gt;3.01 Getting started&lt;/h1&gt;
+&lt;h3 id="openslashcommandwindow"&gt;Open slash command window&lt;/h3&gt;
+&lt;p&gt;The recommended shortcut to trigger slash commands is:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Windows / Linux: ALT-/&lt;/li&gt;
+&lt;li&gt;Mac: CTRL-/&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This has changed since the Washington release, that introduced built in shortcuts that interfere with the shortcut SN Utils used.&amp;#x20;&lt;/p&gt;
+&lt;p&gt;If you can not get used to the new command, you can enable a setting to reclaim the CTRL or CMD key called: &lt;em&gt;Prioritize CTRL-/ and CMD-/ above OOB shortcut&lt;/em&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab301/slashprio-resize.gif" alt="Reclaim the CTRL - CMD key to open slash commands"&gt;&lt;figcaption&gt;&lt;p&gt;Reclaim the CTRL - CMD key to open slash commands&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;In the settings tab, a dark or light theme can be selected, as seen in the screenshot below. Going forward, dark theme screenshots will be shown.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab301/slashcommands1.png" alt=""&gt;&lt;figcaption&gt;&lt;p&gt;Dark and Light theme&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;In the settings, it is also possible to set a custom shortcut. Refer back to the basic settings lab, to see where you can set the custom shortcut to trigger the slash command popup.&lt;/p&gt;
+&lt;h3 id="basiccommands"&gt;Basic commands&lt;/h3&gt;
+&lt;p&gt;Let's start with a few basic navigation commands&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;/me&lt;/code&gt; Open User (sys_user) record of logged-in user&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/st&lt;/code&gt; Open Classic studio in a new tab&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/fd&lt;/code&gt; Open flow designer in a new tab&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/bg&lt;/code&gt; Open empty background script&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/uib&lt;/code&gt; Open UI Builder&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/p&lt;/code&gt; Open the properties table list (sys_properties)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/u&lt;/code&gt; Open the User table list (sys_user)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/docs&lt;/code&gt; Searches the docs site&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;You can force behavior of the commands as follows (on Mac ctrl = cmd):&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;&amp;lt;enter&amp;gt;&lt;/code&gt; Default behavior (compare with .list)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;&amp;lt;ctrl&amp;gt;&amp;lt;enter&amp;gt;&lt;/code&gt; Force open in new tab (compare with .LIST)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;&amp;lt;ctrl&amp;gt;&amp;lt;shift&amp;gt;&amp;lt;enter&amp;gt;&lt;/code&gt; Force open in current tab&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="tablesearchcommands"&gt;Table search commands&lt;/h3&gt;
+&lt;p&gt;There are several built in commands to search tables:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;/p&lt;/code&gt; System Properties&amp;#x20;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/u&lt;/code&gt; Users&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/br&lt;/code&gt; Business Rules&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/si&lt;/code&gt; Script Includes&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/log&lt;/code&gt; System Log&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/app&lt;/code&gt; Application Scopes&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;We already saw the &lt;code&gt;/p&lt;/code&gt; command to navigate from anywhere to the properties table. Much quicker than opening the navigator and typing sys_properties.list right?!&lt;/p&gt;
+&lt;p&gt;But it doesn't stop there, let's unpack!&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab301/slashcommands2.png" alt="Extra Table Search options"&gt;&lt;figcaption&gt;&lt;p&gt;Extra Table Search options&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;In the above screenshot, we see the following&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;The &lt;code&gt;/p&lt;/code&gt; command is used for the properties table&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;ui.session&lt;/code&gt; is added as search query for the name, indicated by &lt;code&gt;&amp;lt;name&amp;gt;&lt;/code&gt; in the hint&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;-s -p&lt;/code&gt;  Are additional switches, &lt;code&gt;-s&lt;/code&gt; adds a condition to the filter to restrict results to current scope and &lt;code&gt;-p&lt;/code&gt;  pins the filter, so the conditions show expanded.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;You have a whole set of switches you can use, the small symbol at the end gives a clue what they do&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;∀&lt;/strong&gt; Adds a condition to the sysparm_query condition.  Example &lt;code&gt;-a&lt;/code&gt; for &lt;code&gt;active=true&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;↝ Adds an extra parameter to the URL. Example &lt;code&gt;-p&lt;/code&gt; for &lt;code&gt;sysparm_filter_pinned=true&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;↥ or ↧ Adds order by parameter. Example &lt;code&gt;-ud&lt;/code&gt; for &lt;code&gt;^ORDERBYDESCsys_updated_on&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;➚ Opens new related page. Example &lt;code&gt;-t&lt;/code&gt; for &lt;code&gt;sys_db_object.do&lt;/code&gt; record&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;So with a typing a few characters, you're able to construct and run an advanced filter that would take multiple steps otherwise!&lt;/p&gt;
+&lt;p&gt;Try a few variations and note the result, for example:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;/p -n&lt;/code&gt; Open new record&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/p -t&lt;/code&gt; Open table definition&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/p -r&lt;/code&gt; Open random record (combine with other like -a)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Besides the &lt;code&gt;&amp;lt;enter&amp;gt;&lt;/code&gt; for current screen or &lt;code&gt;&amp;lt;ctrl&amp;gt;-&amp;lt;enter&amp;gt;&lt;/code&gt; for new tab, you can also confirm your search with &lt;code&gt;&amp;lt;rightarrow&amp;gt;&lt;/code&gt;. This will show the results inline, you can navigate to the record of your choice by hitting the matching number or a mouse click.&lt;/p&gt;
+&lt;p&gt;You can recognize commands where the right arrow click works by the ⇲ symbol.&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab301/slashcommands3.png" alt="Inline results after hitting right arrow" width="563"&gt;&lt;figcaption&gt;&lt;p&gt;Inline results after hitting right arrow&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;Another trick you can use is give an encoded query as parameter. Try the following command:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;/p valueLIKEwashi&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab301/slashcommands4.png" alt="Slash command with encoded query" width="563"&gt;&lt;figcaption&gt;&lt;p&gt;Slash command with encoded query&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;Note that his overrides the default search for name contains.&lt;/p&gt;
+&lt;h3 id="dynamictablesearchcommands"&gt;Dynamic table search commands&lt;/h3&gt;
+&lt;p&gt;Besides the defined table searches, you can just start typing and SN Utils will try to find matching tables.&lt;/p&gt;
+&lt;p&gt;For example, try typing&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;/sys_ux_s&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;You will see something like below&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab301/slashcommands5.png" alt="Dynamic table search" width="375"&gt;&lt;figcaption&gt;&lt;p&gt;Dynamic table search&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;After 3 characters, the tables are automatically searched. In case of &lt;code&gt;sys&lt;/code&gt; tables there are a lot, it will do an additional search after every &lt;code&gt;_&lt;/code&gt;  Until there are less than 100 matches. An extra search can also be triggered via the &lt;code&gt;&amp;lt;rightarrow&amp;gt;&lt;/code&gt; key.&lt;/p&gt;
+&lt;p&gt;You can navigate by keyboard &lt;code&gt;&amp;lt;up&amp;gt;&lt;/code&gt; / &lt;code&gt;&amp;lt;down&amp;gt;&lt;/code&gt; arrows and select with &lt;code&gt;&amp;lt;tab&amp;gt;&lt;/code&gt;. After that, you can apply the same tricks as outlined in the previous section, like applying switches.&lt;/p&gt;
+&lt;p&gt;If you don't know the exact name you can also trigger a contains search, by adding a wildcard (*)&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab301/slashcommands6.png" alt="Wildcard table search" width="375"&gt;&lt;figcaption&gt;&lt;p&gt;Wildcard table search&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;Now you know the basics of slash commands. Take a moment to open slash commands once again. Instead of typing a new one, use the &lt;code&gt;&amp;lt;arrowup&amp;gt;&lt;/code&gt; key. Note that you can scroll through your last used commands.&lt;/p&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji/&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;301&lt;/order&gt;
+        &lt;parent display_value="Lab 3 - Slash command"&gt;c545f250eb8ece107c4cfde5bad0cd64&lt;/parent&gt;
+        &lt;request_feedback&gt;true&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:44&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;9145f250eb8ece107c4cfde5bad0cd65&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;3.01 Getting started&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>64a7a24b3b64b2504731dc50b5e45afd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>3.01 Getting started</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_64a7a24b3b64b2504731dc50b5e45afd</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:42</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

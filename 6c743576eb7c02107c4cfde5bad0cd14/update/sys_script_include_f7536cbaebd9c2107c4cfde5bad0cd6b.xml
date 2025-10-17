@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_snc_sn_utils_cc2.FredsCreatorConUtils</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Only meant to demonstrate some SN Utils functions :)</description>
+        <mobile_callable>false</mobile_callable>
+        <name>FredsCreatorConUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[// FredsCreatorConUtils - Utility functions for CreatorCon
+// Credit: Original concept inspired by Fred Luddy
+
+class FredsCreatorConUtils {
+    /**
+     * Counts metadata records for configured class names
+     * This method queries the sys_metadata table for records that match the class names
+     * specified in the x_snc_sn_utils_ass.snutils_class_names property.
+     * 
+     * @returns {number} The total count of matching metadata records
+     * @example
+     * var utils = new FredsCreatorConUtils();
+     * var count = utils.countMetaData(); // Returns total count of metadata records
+     */
+    countMetaData() {
+        const classes = gs.getProperty('x_snc_sn_utils_ass.snutils_class_names');
+        const gaMetaData = new GlideAggregate('sys_metadata');
+        gaMetaData.addQuery('sys_class_name', 'IN', classes);
+        gaMetaData.addAggregate('COUNT');
+        gaMetaData.query();
+
+        let rows = 0;
+        if (gaMetaData.next()) {
+            rows = gaMetaData.getAggregate('COUNT');
+        }
+        gs.info(`Total count of metadata records: ${rows}`);
+        return rows;
+    }
+
+    /**
+     * Retrieves detailed information about a Script Include record
+     * This method fetches and logs comprehensive details about a Script Include,
+     * including its name, API name, access controls, and other metadata.
+     * 
+     * @param {string} sysId - The sys_id of the Script Include record to query
+     * @returns {boolean} True if record found and logged successfully, false otherwise
+     * @throws {Error} If no sys_id is provided
+     * @example
+     * var utils = new FredsCreatorConUtils();
+     * var success = utils.getScriptIncludeInfo('sys_id_value');
+     * // Logs detailed Script Include information to the system log
+     */
+    getScriptIncludeInfo(sysId) {
+        if (!sysId) {
+            gs.warn('FredsCreatorConUtils.getScriptIncludeInfo: No sys_id provided');
+            return false;
+        }
+
+        const grScriptInclude = new GlideRecord('sys_script_include');
+        if (grScriptInclude.get(sysId)) {
+            gs.info('Script Include Details:');
+            gs.info(`  Name: ${grScriptInclude.getValue('name')}`);
+            gs.info(`  API Name: ${grScriptInclude.getValue('api_name')}`);
+            gs.info(`  Client Callable: ${grScriptInclude.getValue('client_callable')}`);
+            gs.info(`  Access: ${grScriptInclude.getValue('access')}`);
+            gs.info(`  Caller Access: ${grScriptInclude.getValue('caller_access')}`);
+            gs.info(`  Active: ${grScriptInclude.getValue('active')}`);
+            gs.info(`  Description: ${grScriptInclude.getValue('description')}`);
+            gs.info(`  Scope: ${grScriptInclude.getValue('sys_scope')}`);
+            gs.info(`  Policy: ${grScriptInclude.getValue('sys_policy')}`);
+            return true;
+        } else {
+            gs.warn(`FredsCreatorConUtils.getScriptIncludeInfo: Record not found for sys_id: ${sysId}`);
+            return false;
+        }
+    }
+
+    /**
+     * Counts incidents grouped by assignment group.
+     * This method queries the incident table, groups by assignment_group, and returns counts per group, including group sys_id and name.
+     *
+     * @returns {Array} Array of objects: [{ group_sys_id, group_name, count }, ...]
+     * @example
+     * var utils = new FredsCreatorConUtils();
+     * var groupCounts = utils.countIncidentsByAssignmentGroup();
+     * // groupCounts = [{ group_sys_id: '...', group_name: '...', count: 12 }, ...]
+     */
+    countIncidentsByAssignmentGroup() {
+        const ga = new GlideAggregate('incident');
+        ga.addAggregate('COUNT');
+        ga.groupBy('assignment_group');
+        ga.query();
+        const results = [];
+        while (ga.next()) {
+            const group_sys_id = ga.getValue('assignment_group');
+            const count = parseInt(ga.getAggregate('COUNT'), 10);
+            let group_name = '';
+            if (group_sys_id) {
+                const groupGR = new GlideRecord('sys_user_group');
+                if (groupGR.get(group_sys_id)) {
+                    group_name = groupGR.getValue('name');
+                }
+            }
+            results.push({ group_sys_id, group_name, count });
+        }
+        return results;
+    }
+
+    get type() {
+        return 'FredsCreatorConUtils';
+    }
+}]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>fred.luddy</sys_created_by>
+        <sys_created_on>2024-04-04 23:23:59</sys_created_on>
+        <sys_id>f7536cbaebd9c2107c4cfde5bad0cd6b</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_name>FredsCreatorConUtils</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_script_include_f7536cbaebd9c2107c4cfde5bad0cd6b</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-07-03 21:19:46</sys_updated_on>
+    </sys_script_include>
+</record_update>

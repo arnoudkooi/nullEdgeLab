@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>0045f250eb8ece107c4cfde5bad0cd61</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+		
+		&lt;h1 id="lab2listformsandotheruis"&gt;&lt;img src="200.svg" alt="emoji" /&gt;Lab 2 - List, Forms and other UIs&lt;/h1&gt;
+&lt;p&gt;Up until today, Lists and Forms are essential in ServiceNow.&lt;br&gt;SN Utils can add a series of features to help you navigate around to unlock extra features faster and work more effectively. In the third section will look at other UIs where SN Utils adds magic.&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab200/listsformsfun.jpg" alt="Funny list and form illustration" width="375"&gt;&lt;figcaption&gt;&lt;p&gt;Lists and forms!&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;In this lab, we will explore the features. We'll also start using slash commands. Much more on slash commands going forward! There's also a page covering other UI's that get some TLC&lt;/p&gt;
+&lt;div class="info-hint"&gt;
+Features often are integrated and tied into each other. The structure of the labs is to give guidance to the story, they are meant as guardrails, not fences! You may for example already get an introduction to slash commands in this lab!
+&lt;/div&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji&gt;&amp;amp;#x1F4DC; &lt;/emoji&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;200&lt;/order&gt;
+        &lt;parent/&gt;
+        &lt;request_feedback&gt;false&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:38&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;0045f250eb8ece107c4cfde5bad0cd61&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;Lab 2 - List, Forms and other UIs&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>90a7224b3b64b2504731dc50b5e45a7d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Lab 2 - List, Forms and other UIs</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_90a7224b3b64b2504731dc50b5e45a7d</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:42</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

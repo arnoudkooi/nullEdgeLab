@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="db_image">
+    <db_image action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category/>
+        <format/>
+        <height/>
+        <image>366293a8eb3182107c4cfde5bad0cd58</image>
+        <name>300.svg</name>
+        <size_bytes>2303</size_bytes>
+        <sys_class_name>db_image</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-04-23 08:53:45</sys_created_on>
+        <sys_id>525217a8eb3182107c4cfde5bad0cd68</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>300.svg</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>db_image_525217a8eb3182107c4cfde5bad0cd68</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2024-04-23 08:53:53</sys_updated_on>
+        <thumbnail/>
+        <width/>
+    </db_image>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/svg+xml</content_type>
+        <file_name>image</file_name>
+        <hash>d565faa0d50217ec88ce0e7aa8be1bc6692c3f47b10ee88a1af6fbe5513e6d4c</hash>
+        <image_height/>
+        <image_width/>
+        <size_bytes>2303</size_bytes>
+        <size_compressed>864</size_compressed>
+        <state>available</state>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-04-23 08:53:51</sys_created_on>
+        <sys_id>366293a8eb3182107c4cfde5bad0cd58</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2024-04-23 08:53:53</sys_updated_on>
+        <table_name>ZZ_YYdb_image</table_name>
+        <table_sys_id>525217a8eb3182107c4cfde5bad0cd68</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAA/w==</data>
+        <length>16</length>
+        <position>0</position>
+        <sys_attachment display_value="image" sys_id="366293a8eb3182107c4cfde5bad0cd58">366293a8eb3182107c4cfde5bad0cd58</sys_attachment>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-04-23 08:53:51</sys_created_on>
+        <sys_id>766293a8eb3182107c4cfde5bad0cd58</sys_id>
+    </sys_attachment_doc>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>7VZbb9pKEH5OfsXW5+lIu8tefUGhFZC0qtRKR6rU14gYl7hxbGSbQM+vP98sJoHTqOfS9q0iYczszOw331zg4tXuvmIPRduVTT2JtFQRK+q8WZb1ahJt+k8ijV69PL94IQR7U9RFu+ibdsymy+amYG+ratP1QcWMlnDm7MPHN+xqt27anv1RbVbibc1kUH7c3zFmsVSKzTZltWTqd8aEQPjuYXUMQkesXE6i4r75XEYMCOtuEt32/Xo8Gm23W7m1smlXI6OUGsF1MBnvqrK+e85QZ1k2CqcwnURqvYvYl708P2MPZbGdNaRniiUGf8TB4qYqxM0iv1u1zaYGmrrYsiMLXDnu1ou8mETrtuiK9qGIkMkqIL/eXab26hri0vtr6M8u1ov+ln0qq2oS/TbT87m1EQN5zV3xlUJsy2V/O4nMowLQi89NCXICmEf9fdkXbVVCgDaUDle/d6l0XFsZn5+d5UpmQsuYG2EO752WGddcy5TDKDfSQWu5gyXZDLJT3EgvyNZLgzixUJK89CBjrnItPVfwJX/9JHFxF2JaWHugcVLncIOLNAhpyAkyoc+5MBQRdpbuFU6meM7mLqFgHkZ4Srl2hO2QWjQCpbjmhNXXbjp1+ojV1+lM/xOr+WL9d1L/A9mA8N5Z4jOjFClnYhyMIXcjKIVY2krolBsvfS5iMJYhUxVS4gnITd4hQc2tyx1cHAxi0KGJZUvVQwkqYVELIzPcN3cxmNAp0eGJovB0wBCIOWFlquzUmiNWThXf12ueimisdNRroYwKQFVIMMN/IvRzmK5MoswxplPF/6/UE6b4gIjvERm+R4T+ke5woAdpBwN/ODDfOiCFoyQh4zzEDGNGI7UfNnl8+8HFDpYnsewQ6/HADYpkHzOMmn1HzcN9LJMcnZCEvohRcZpVKr8NnZHHwRtt4wHEJvhkMXnC4aq5p1CG4ntMPDcOVw9M/flVgeqmLo6qoy/xmv30OQrbI5NZHraOpmEYNgiNif+3U0RLjkbHh1mimYqHhXHSg36eXVk9tExGY+RzxRWczbf2lnnaWyhQsKcuigX5oPhVClwZbUxOr6Mdul/Hz6zRuU8p84RKvAdykD+kMr++N06/Ny5GK3rD74aX538BgdnyQf8IAAA=</data>
+        <length>1140</length>
+        <position>1</position>
+        <sys_attachment display_value="image" sys_id="366293a8eb3182107c4cfde5bad0cd58">366293a8eb3182107c4cfde5bad0cd58</sys_attachment>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-04-23 08:53:51</sys_created_on>
+        <sys_id>f66293a8eb3182107c4cfde5bad0cd58</sys_id>
+    </sys_attachment_doc>
+</record_update>

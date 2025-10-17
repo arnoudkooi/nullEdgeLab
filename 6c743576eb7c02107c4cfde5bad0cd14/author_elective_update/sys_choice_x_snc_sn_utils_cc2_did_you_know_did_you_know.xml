@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="did_you_know" table="x_snc_sn_utils_cc2_did_you_know" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>did_you_know</element>
+            <name>x_snc_sn_utils_cc2_did_you_know</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2024-03-11 22:52:06</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>did_you_know</sys_name>
+            <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+            <sys_update_name>sys_choice_x_snc_sn_utils_cc2_did_you_know_did_you_know</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2024-03-11 22:52:06</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>did_you_know</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Not rated</label>
+            <language>en</language>
+            <name>x_snc_sn_utils_cc2_did_you_know</name>
+            <sequence>-1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2024-03-11 22:52:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2024-03-11 22:52:27</sys_updated_on>
+            <value>notrated</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>did_you_know</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Nice</label>
+            <language>en</language>
+            <name>x_snc_sn_utils_cc2_did_you_know</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2024-03-11 22:53:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2024-03-11 22:54:10</sys_updated_on>
+            <value>nice</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

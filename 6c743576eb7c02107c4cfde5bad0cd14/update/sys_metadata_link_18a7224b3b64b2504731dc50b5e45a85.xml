@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>1a45f250eb8ece107c4cfde5bad0cdf2</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+		
+		&lt;h1 id="501vscodesync"&gt;&lt;img src="500.svg" alt="emoji" /&gt;5.01 VS Code sync&lt;/h1&gt;
+&lt;p&gt;We'll walk through the installation process as well as highlight the main features.&lt;/p&gt;
+&lt;h3 id="installinginvscode"&gt;Installing in VS Code&lt;/h3&gt;
+&lt;p&gt;First, let's make sure we have the extension installed.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab501/scriptsyncinstall.png" alt="Installing sn-scriptsync"&gt;&lt;figcaption&gt;&lt;p&gt;Installing sn-scriptsync&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Just go to the extension side panel, search &lt;em&gt;sn utils&lt;/em&gt; or &lt;em&gt;sriptsync&lt;/em&gt; and install it.&lt;/p&gt;
+&lt;p&gt;There is one setting to check:&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab501/scriptsync2.png" alt="Matching names to auto start" width="563"&gt;&lt;figcaption&gt;&lt;p&gt;Matching names to auto start&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;It is convenient to create a folder you will use that matches the name in the setting. &lt;br&gt;Be default if you use a folder called &lt;em&gt;scriptsync&lt;/em&gt;, it will auto start the Web Socket server, needed to use sn-scriptsync when you open this folder in VS Code.&lt;/p&gt;
+&lt;p&gt;After opening the folder, we should see this in the bottom of VS Code.&lt;/p&gt;
+&lt;p&gt;&amp;#x20;&lt;img src="https://storage.googleapis.com/snutilscc/lab501/scriptsync3.png" alt="" /&gt;&lt;/p&gt;
+&lt;p&gt;The server can always be started or stopped with a click on this button.&lt;/p&gt;
+&lt;h3 id="basicusage"&gt;Basic usage&lt;/h3&gt;
+&lt;p&gt;In VS Code, we only need to check if the setting &lt;em&gt;Enable sn-scriptsync buttons (VS Code)&lt;/em&gt; is checked. This makes sure the save icons are show before script fields.&lt;/p&gt;
+&lt;p&gt;After that, let's open the Script Include &lt;em&gt;CreatorConUtils&lt;/em&gt; &lt;br&gt;&lt;code&gt;/si creatorconutils&lt;/code&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab501/scriptsync4.png" alt="sn-scriptsync in action"&gt;&lt;figcaption&gt;&lt;p&gt;sn-scriptsync in action&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Basic usage is simple and involves following steps;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Click the save Icon next to the script.&lt;/li&gt;
+&lt;li&gt;This will open the helper tab. This tab is a proxy between the instance and VS Code and uses a web socket connection. If this is the first time you use scriptsync for an instance, you need to approve communication (see next section)&lt;/li&gt;
+&lt;li&gt;Once approved the script is sent and stored to VS Code and stored locally, in the structure: &lt;code&gt;instance/scopename/tablename/fieldname.extesnion&lt;/code&gt;&lt;br&gt;   This example this results to:&lt;br&gt;   &lt;code&gt;/snutils/x_snc_sn_utils_cc2/sys_script_include/CreatorConUtils.script.js&lt;/code&gt;&lt;br&gt;   In the JSON files metadata is store, you can check them if you like&lt;/li&gt;
+&lt;li&gt;The script is opened, and you can start editing. Just add a comment and save.&lt;/li&gt;
+&lt;li&gt;Instantly, you should see the update back in the instance!&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Getting back to approve step (2 in last screenshot). This must be done in the helper tab.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;The helper tab icon turns red when there is an error, or need for attention.&lt;/li&gt;
+&lt;li&gt;Only the first time, you will need to allow connectivity. After that, you can manage it from the instances tab.&lt;/li&gt;
+&lt;li&gt;The table in the helper tab shows a log of all activity. Each activity will be displayed in the log. Note that this log is not stored.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab501/scriptsync5.png" alt="Approve instance in helper tab"&gt;&lt;figcaption&gt;&lt;p&gt;Approve instance in helper tab&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3 id="loadscopeartifacts"&gt;Load scope artifacts&lt;/h3&gt;
+&lt;p&gt;Instead of loading each file by clicking it in the instance, you can pull in all scope script files.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab501/scriptsync6.png" alt="Load all scripts"&gt;&lt;figcaption&gt;&lt;p&gt;Load all scripts&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;ol&gt;
+&lt;li&gt;In the activity bar, choose the sn-scriptsync icon&lt;/li&gt;
+&lt;li&gt;In the bottom, click the &lt;em&gt;Load Scope&lt;/em&gt; action&lt;/li&gt;
+&lt;li&gt;Note in the helper tab, that this will trigger requests to the instance, that can be viewed in the helper tab.&lt;/li&gt;
+&lt;li&gt;After a few seconds, you will see the structure built up. Note that this is not the file structure, but a slightly different view, that is similar to how it is presented in Studio&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Note that most of these options are also  context menu or command palette. Have a look and play with them.&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab501/scriptsync7.png" alt="Context menu" width="375"&gt;&lt;figcaption&gt;&lt;p&gt;Context menu&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;Also, there are a few &lt;a href="https://www.youtube.com/results?search_query=sn-scriptsync+arnoudkooi\&amp;sp=CAI%253D" target="_blank"&gt;YouTube videos&lt;/a&gt; you can check.&lt;/p&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji/&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;501&lt;/order&gt;
+        &lt;parent display_value="Lab 5 - sn-scriptsync"&gt;0245f250eb8ece107c4cfde5bad0cd69&lt;/parent&gt;
+        &lt;request_feedback&gt;true&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:47&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;1a45f250eb8ece107c4cfde5bad0cdf2&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;5.01 VS Code sync&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>18a7224b3b64b2504731dc50b5e45a85</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>5.01 VS Code sync</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_18a7224b3b64b2504731dc50b5e45a85</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:42</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

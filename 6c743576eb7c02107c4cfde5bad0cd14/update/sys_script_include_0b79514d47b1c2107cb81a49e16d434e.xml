@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_snc_sn_utils_cc2.CertBuilder</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>CertBuilder</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var CertBuilder = Class.create();
+CertBuilder.prototype = {
+    initialize: function() {
+
+	},
+    //test to
+
+	buildCertForUser :function () {
+
+        var gaLabs = new GlideAggregate("x_snc_sn_utils_cc2_did_you_know");
+        gaLabs.addEncodedQuery("request_feedback=true^state=finished^score_knowledgeISNOTEMPTY^score_valueISNOTEMPTY");
+        gaLabs.addAggregate('COUNT');
+        gaLabs.addAggregate('AVG', 'score_knowledge');
+        gaLabs.addAggregate('AVG', 'score_value');
+		gaLabs.groupBy('state');
+		gaLabs.setLimit(1);
+        gaLabs.query();
+
+		var grUser = new GlideRecord("sys_user");
+        grUser.get(gs.getUserID());
+        let name = grUser.getValue('name');
+
+        while (gaLabs.next()) {
+            var knowledge = gaLabs.getAggregate('AVG', 'score_knowledge');
+            var value = gaLabs.getAggregate('AVG', 'score_value');
+			result =  this.buildCert(name,knowledge,value);
+			return result;
+		}
+
+	},
+
+    buildCert: function(name, knowledge, value) {
+        
+		knowledge = Math.round(knowledge);
+        value = Math.round(value);
+		
+		// Field mapping
+        var pdfTemplateSysId = this._scoreToPdfId(knowledge,value),
+            tableName = "sys_user",
+            recordSysId = gs.getUserID(),
+            pdfName = `SN Utils Certificate ${knowledge}${value}.pdf`;
+
+        var fieldMap = {
+            "name": name,
+        };
+
+        // Flatten document
+        var flatten = {
+            "FlattenType": "partially_flatten"
+        };
+
+        // Execute API
+        var v = new sn_pdfgeneratorutils.PDFGenerationAPI;
+        var result = v.fillDocumentFieldsAndFlatten(fieldMap, pdfTemplateSysId, tableName, recordSysId, pdfName, flatten);
+
+		// ET phone home!
+		let feedBackObject = {
+            "source": gs.getProperty("instance_name"),
+            "order": 1000,
+            "score_knowledge": knowledge,
+            "score_value": value,
+            "feedback": name,
+            "updated": new GlideDateTime().getDisplayValue()
+        };
+        let lu = new LabUtils();
+        lu.sendFeedBack(feedBackObject);
+
+		return result;
+
+    },
+
+	//I'm so focused, while working at this function, but I do need 
+	//to save often!
+    _scoreToPdfId: function(knowledge, value) {
+        var grAttachment = new GlideRecord('sys_attachment');
+        grAttachment.get("file_name", `${knowledge}${value}.pdf`);
+        return grAttachment.getUniqueValue();
+    },
+
+
+
+
+
+    type: 'CertBuilder',
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    // Nothing to see here, why did you came sa far here in the first place ;)
+    // Anyway, No manipulating please :) not used, but this is created with some AI magic
+    getCertObj: function(nr) {
+        var certObj = [{
+                "knowledge": "Low",
+                "enjoyment": "High",
+                "title": "Enthusiastic Explorer",
+                "emoji": "]]>🌟<![CDATA[",
+                "description": "You've discovered something new and loved the journey! Your spirit for learning is as bright as your smile when you find a fun fact."
+            },
+            {
+                "knowledge": "Low",
+                "enjoyment": "Medium",
+                "title": "Curious Cat",
+                "emoji": "]]>🐱<![CDATA[",
+                "description": "You didn't know this before, but your curiosity is now fully piqued. You're all set to dive deeper and learn more, showing that every day holds a new adventure."
+            },
+            {
+                "knowledge": "Low",
+                "enjoyment": "Low",
+                "title": "Adventurous Analyst",
+                "emoji": "]]>🧭<![CDATA[",
+                "description": "You didn’t know this, and it didn't quite catch your fancy, but every piece of knowledge is a stepping stone to greater understanding."
+            },
+            {
+                "knowledge": "Medium",
+                "enjoyment": "High",
+                "title": "Pleasantly Surprised Penguin",
+                "emoji": "]]>🐧<![CDATA[",
+                "description": "You were somewhat familiar with this, but the details brought unexpected delight. Your adaptability makes learning continuously enjoyable."
+            },
+            {
+                "knowledge": "Medium",
+                "enjoyment": "Medium",
+                "title": "Reflective Realist",
+                "emoji": "]]>🤔<![CDATA[",
+                "description": "You were somewhat aware of this topic, and your feelings are neutral. Your balanced view keeps you grounded in both familiar and new territories."
+            },
+            {
+                "knowledge": "Medium",
+                "enjoyment": "Low",
+                "title": "Indifferent Informant",
+                "emoji": "]]>😐<![CDATA[",
+                "description": "You were aware of this, but it fails to spark your interest. Your calm approach to familiar facts shows that sometimes, knowledge is just another tool in your belt."
+            },
+            {
+                "knowledge": "High",
+                "enjoyment": "High",
+                "title": "Knowledge Knight",
+                "emoji": "]]>🛡<![CDATA[️",
+                "description": "You knew this already, and your expertise shines like armor. Not only do you know your stuff, but you also enjoy basking in the glow of familiar knowledge."
+            },
+            {
+                "knowledge": "High",
+                "enjoyment": "Medium",
+                "title": "Joyful Genius",
+                "emoji": "]]>😄<![CDATA[",
+                "description": "You knew this already, and it still brings you joy! Your knowledge is profound, and your enthusiasm is infectious, proving that true geniuses never tire of their passions."
+            },
+            {
+                "knowledge": "High",
+                "enjoyment": "Low",
+                "title": "Skeptical Scholar",
+                "emoji": "]]>🤨<![CDATA[",
+                "description": "You knew this already, but it doesn’t thrill you. You wear your cap of critical thinking, always ready to explore further and challenge the status quo."
+            }
+        ];
+
+        return certObj[nr];
+    }
+
+
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-04-24 13:24:27</sys_created_on>
+        <sys_id>0b79514d47b1c2107cb81a49e16d434e</sys_id>
+        <sys_mod_count>77</sys_mod_count>
+        <sys_name>CertBuilder</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_script_include_0b79514d47b1c2107cb81a49e16d434e</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2024-08-04 22:18:23</sys_updated_on>
+    </sys_script_include>
+</record_update>

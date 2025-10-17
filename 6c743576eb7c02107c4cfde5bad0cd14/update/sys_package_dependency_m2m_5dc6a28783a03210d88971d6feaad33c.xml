@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Incident" source="com.snc.incident">c0c3db7cd08322105590fd9a5a77e7c9</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-03-30 21:53:24</sys_created_on>
+        <sys_id>5dc6a28783a03210d88971d6feaad33c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2024-03-30 21:53:24</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

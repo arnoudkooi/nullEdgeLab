@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>8845f250eb8ece107c4cfde5bad0cd5f</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+		
+		&lt;h1 id="103popupwindow"&gt;&lt;img src="100.svg" alt="emoji" /&gt;1.03 Popup window&lt;/h1&gt;
+&lt;p&gt;In the below GIF, you can quickly see the tabs available in the popup.&lt;/p&gt;
+&lt;p&gt;For some of the tabs, we will get more detail later, this is a quick overview of the what and the why of the tabs.&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab103/popup-tabs-original.gif" alt=""&gt;&lt;figcaption&gt;&lt;p&gt;Overview of tabs&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;div class="info-hint"&gt;
+Admin Required! SN Utils uses the context of the current user. If you're not an Admin, at many places it is likely that you will not have access to the data and, hence not see anything.
+&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;Update Set&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The list shows the Update sets in the current scope you have selected. You can filter, set active, or open the update set in a new tab.&lt;/p&gt;
+&lt;div class="info-hint"&gt;
+This is one of the oldest features in SN Utils. I don't think it is that useful, so may remove it at some point. Let me know your thoughts in the feedback.
+&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;Updates&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The update shows the last 20 updates (sys_update_xml records) updated by the current user. You can filter, open the update record or update the target record.&lt;br&gt;A nice use case for this is when you edit something in a specific interface, for example, UI Builder. You can quickly access the underlying created records.&lt;/p&gt;
+&lt;h3 id="nodes"&gt;Nodes&lt;/h3&gt;
+&lt;p&gt;The nodes list the active nodes in your instance. You can see your current node as well as force switch to a different one.&amp;#x20;&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab103/nodes.png" alt="" width="375"&gt;&lt;figcaption&gt;&lt;p&gt;Node switching&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;This is useful for troubleshooting, for example when you want to review node logs or a table of logged-in users. Your lab instance only has one node, so you can't test it here.&lt;br&gt;Node switching is also not supported in Safari / WebKit based browsers.&lt;/p&gt;
+&lt;h3 id="tables"&gt;Tables&lt;/h3&gt;
+&lt;p&gt;The tables tab shows a list of all tables in your instance. For performance, the list is loaded once a day and cached. You can force a refresh by clicking the refresh button. This feature is a great way to spend some time and quickly explore tables.&lt;br&gt;With the icons in each row, you can quickly open the list, table structure or ERD of that table.&lt;/p&gt;
+&lt;div class="info-hint"&gt;
+To prevent closing the popup when clicking a link, hold CTRL/CMD when clicking a link
+&lt;/div&gt;
+&lt;h3 id="users"&gt;Users&lt;/h3&gt;
+&lt;p&gt;When in a list and you have selected the Updated By or Created By, depending on the username convention, it may not be trivial who is behind it.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab103/users.png" alt=""&gt;&lt;figcaption&gt;&lt;p&gt;User revealed&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;When selecting text and opening the popup, it will try to look up that user and reveal its identity.&lt;/p&gt;
+&lt;div class="info-hint"&gt;
+This feature may also be removed in the near future.
+&lt;/div&gt;
+&lt;h3 id="gliderecord"&gt;&lt;strong&gt;GlideRecord&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;When you have opened a List or Record and open the GlideRecord tab, there will be a template script you can adjust and then copy. This can be a base you can further adjust for your use case.&lt;br&gt;You can change the variable name (don't use gr please). Your settings will immediately be applied. Give it a try.&lt;br&gt;There is also a button to open the prepared script in a new background script.&lt;/p&gt;
+&lt;h3 id="slashcommands"&gt;Slashcommands&lt;/h3&gt;
+&lt;p&gt;Here, we view and manage slash commands. Lab 3 is dedicated to slash commands.&lt;/p&gt;
+&lt;h3 id="settings"&gt;Settings&lt;/h3&gt;
+&lt;p&gt;We already took a quick look at the settings. We will get back to it, but leave it for now.&lt;/p&gt;
+&lt;h3 id="about"&gt;About&lt;/h3&gt;
+&lt;p&gt;In the About tab, you see some links to resources as well as the version you're running&lt;/p&gt;
+&lt;div class="info-hint"&gt;
+If you don't see the version on this tab you're likely not on a ServiceNow instance. If you are, please try the good old refresh, logging out and in again
+&lt;/div&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji/&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;103&lt;/order&gt;
+        &lt;parent display_value="Lab 1 - Getting started"&gt;6b35f250eb8ece107c4cfde5bad0cd5d&lt;/parent&gt;
+        &lt;request_feedback&gt;true&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:38&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;8845f250eb8ece107c4cfde5bad0cd5f&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;1.03 Popup window&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>6ca7a24b3b64b2504731dc50b5e45afa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1.03 Popup window</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_6ca7a24b3b64b2504731dc50b5e45afa</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:42</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="8227f13eeb7c02107c4cfde5bad0cd03" label="Lab Content" max_length="40" name="x_snc_sn_utils_cc2_did_you_know" type="collection">
+        <element label="Feedback" max_length="8000" name="feedback" type="string"/>
+        <element label="emoji" max_length="10" name="emoji" type="string"/>
+        <element display="true" label="Title" max_length="100" name="title" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" label="Prior Knowledge" max_length="40" name="score_knowledge" type="integer">
+            <choice>
+                <element inactive_on_update="false" label="Medium" value="1"/>
+                <element inactive_on_update="false" label="Low" value="0"/>
+                <element inactive_on_update="false" label="High" value="2"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true,html_sanitize=false" label="Content" max_length="65000" name="content" type="html"/>
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="Parent" max_length="32" name="parent" reference="x_snc_sn_utils_cc2_did_you_know" reference_qual="type=lab^EQ" reference_qual_condition="type=lab^EQ" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" label="Perceived Value" max_length="40" name="score_value" type="integer">
+            <choice>
+                <element inactive_on_update="false" label="Medium" value="1"/>
+                <element inactive_on_update="false" label="High" value="2"/>
+                <element inactive_on_update="false" label="Low" value="0"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="true" label="Request Feedback" max_length="40" name="request_feedback" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="new" label="State" max_length="40" name="state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="New" sequence="10" value="new"/>
+                <element inactive_on_update="false" label="In Progress" sequence="20" value="in_progress"/>
+                <element inactive="true" inactive_on_update="true" label="Review" sequence="30" value="Review"/>
+                <element inactive_on_update="false" label="Finished" sequence="40" value="finished"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Snippet" max_length="65000" name="snippet" type="script"/>
+        <element attributes="edge_encryption_enabled=true" label="Order" max_length="40" name="order" type="integer"/>
+        <index name="index">
+            <element name="parent"/>
+        </index>
+    </element>
+</database>

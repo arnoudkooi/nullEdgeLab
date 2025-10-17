@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="db_image">
+    <db_image action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category/>
+        <format/>
+        <height/>
+        <image>aa624ae1eb09ca107c4cfde5bad0cd24</image>
+        <name>4.svg</name>
+        <size_bytes>914</size_bytes>
+        <sys_class_name>db_image</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-03-19 22:51:03</sys_created_on>
+        <sys_id>b652c6e1eb09ca107c4cfde5bad0cdf8</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>4.svg</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>db_image_b652c6e1eb09ca107c4cfde5bad0cdf8</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2024-03-19 22:51:09</sys_updated_on>
+        <thumbnail/>
+        <width/>
+    </db_image>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/svg+xml</content_type>
+        <file_name>image</file_name>
+        <hash>3506a3feba270531a85d226a4c7f1f2ba68b9398a44129913d43242171b08884</hash>
+        <image_height/>
+        <image_width/>
+        <size_bytes>914</size_bytes>
+        <size_compressed>513</size_compressed>
+        <state>available</state>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-03-19 22:51:09</sys_created_on>
+        <sys_id>aa624ae1eb09ca107c4cfde5bad0cd24</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2024-03-19 22:51:11</sys_updated_on>
+        <table_name>ZZ_YYdb_image</table_name>
+        <table_sys_id>b652c6e1eb09ca107c4cfde5bad0cdf8</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAA/w==</data>
+        <length>16</length>
+        <position>0</position>
+        <sys_attachment display_value="image" sys_id="aa624ae1eb09ca107c4cfde5bad0cd24">aa624ae1eb09ca107c4cfde5bad0cd24</sys_attachment>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-03-19 22:51:09</sys_created_on>
+        <sys_id>ea624ae1eb09ca107c4cfde5bad0cd24</sys_id>
+    </sys_attachment_doc>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>bVPLkpswEPwVlXLZVC0P8TQu8GXzOO1pb7lsySDDZIXkEmNj5+szxmDHW4GimG6mW6PRUA7Hlo3QYFfxSKScdQraDglEIWenXpuh4h3ifh0E4zj6Y+xb1wZRGIYBSeeU9UmD+fhfoiiKIpi+TqnrYS9rVfG9U4NyR8WZPSq303YkMTSNMnxTtgydNMPOur7iU6glqicvSuOCeSKM06+XrE25l9ixpuKvUZqsmBBJ/HKNwiL005hFaSH8LCVMZJQlqX+Li8KPF5An8V0yAXJaoiL1k/wuiOK70xQvS1zBVMYsWWr6xdmAzn7Qtr+E07UQ3tx4kflhIvIbTe1StdxXfHtAfGB/WzAV7wGVu/ET0kCviq9urKVGA57JnLMdaE2LZ9G3VfL9Cj130FSQOipjm2bmbprQz/JVEgsebEpUJ1wclvIfsy8rWIPeTvagCb8ogwd3Zj8tdlA/P8L317cflPxGpw+1eh7odD0aBdjNJgOeL4UZOnypZ+4oHUiDn9hxntR8quiqdQrr7lPeAH/IsIg4u2zFk6burKv4gNJRcxtwqkaw1FaN1NTRAYJpvd42pNLOwy1nBwM1YW8LDdzdJ7tG1dbJq4Gxhib6n+HtJTo4PQkW0i1ocETh5xlNRb6iEU7K4GKxKYN2fuiP2vwFAnvT85IDAAA=</data>
+        <length>672</length>
+        <position>1</position>
+        <sys_attachment display_value="image" sys_id="aa624ae1eb09ca107c4cfde5bad0cd24">aa624ae1eb09ca107c4cfde5bad0cd24</sys_attachment>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2024-03-19 22:51:09</sys_created_on>
+        <sys_id>6e624ae1eb09ca107c4cfde5bad0cd24</sys_id>
+    </sys_attachment_doc>
+</record_update>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>6b35f250eb8ece107c4cfde5bad0cd5d</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+&lt;h1 id="lab1gettingstarted"&gt;&lt;img src="100.svg" alt="emoji"&gt;Lab 1 - Getting started&lt;/h1&gt;
+&lt;p&gt;Many of you may already know and use SN Utils.&lt;br&gt;It is a browser extension that aims to uplift your productivity, experience and even joy while working with ServiceNow!&lt;/p&gt;
+&lt;div align="left"&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab100/SNUtils.svg" alt="SN Utils Logo" width="375"&gt;
+&lt;figcaption&gt;
+&lt;p&gt;SN Utils Logo&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;
+&lt;p&gt;During the labs, we will deep dive into the capabilities it offers. I hope it will be a fun and learning experience, and you'll leave with a filled toolbelt you can use in your day-to-day job!&lt;/p&gt;
+&lt;p&gt;The screenshots are made on a Mac in Chrome. If you are using a different OS / Browser, things may look slightly different.&lt;/p&gt;
+&lt;div class="info-hint"&gt;Note: SN Utils is a personal project of Arnoud Kooi, not a ServiceNow product. The source is on GitHub to assess.&lt;/div&gt;
+&lt;h3 id="followingthelab"&gt;Following the lab&lt;/h3&gt;
+&lt;p&gt;During the lab, you're flexible how you consume it. It's encouraged to follow along on your laptop, but you can work at your own pace and if you're ahead, guide, your neighbour!&lt;/p&gt;
+&lt;h3 id="labguideinyourinstance"&gt;Lab guide in your instance&lt;/h3&gt;
+&lt;p&gt;In your instance, you will find the lab guide as well. It would be great if you could use that!&lt;/p&gt;
+&lt;p&gt;At the end of each section, you got the option to give any feedback you want. Besides, there are 2 questions. The answers will be collected and shown during the session.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab100/feedback.png" alt=""&gt;
+&lt;figcaption&gt;
+&lt;p&gt;Feedback form in your student instance&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;Answering the 2 questions for each section will &lt;strong&gt;unlock a digital souvenir!&lt;/strong&gt;&lt;/p&gt;
+&lt;h3 id="missedsomething"&gt;Missed something&lt;/h3&gt;
+&lt;p&gt;This lab covers a lot, but not everything. Leave feedback in the Lab or raise your hand if something not to be missed is not covered at the end of the lab!&lt;/p&gt;
+&lt;h3 id="thankyou"&gt;Thank you!&lt;/h3&gt;
+&lt;p&gt;At this point I already want to acknowledge everyone that supported SN Utils, whether that is as a user, you published content on LinkedIn, YouTube, are a Patreon, interact or contribute via GitHub SN Devs Slack left a review or comment or any other way. Calling out names, I would forget a lot of others. It all contributed to a total installed base of well above 100,000 with many of them relying on it in their day-to-day job. Be assured, your support means a lot, thank you!&lt;/p&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji&gt;&amp;amp;#x1F423; &lt;/emoji&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;100&lt;/order&gt;
+        &lt;parent/&gt;
+        &lt;request_feedback&gt;false&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:36&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;6b35f250eb8ece107c4cfde5bad0cd5d&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;Lab 1 - Getting started&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>6ca7a24b3b64b2504731dc50b5e45af5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Lab 1 - Getting started</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_6ca7a24b3b64b2504731dc50b5e45af5</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:42</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

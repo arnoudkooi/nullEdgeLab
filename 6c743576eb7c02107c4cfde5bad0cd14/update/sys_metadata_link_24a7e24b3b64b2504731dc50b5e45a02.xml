@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>a445f250eb8ece107c4cfde5bad0cd62</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+&lt;h1 id="202forms"&gt;&lt;img src="200.svg" alt="emoji"&gt;2.02 Forms&lt;/h1&gt;
+&lt;p&gt;Now that we have seen what can be done in lists, let's move on to forms! &lt;br&gt;We'll start with a few that every ServiceNow user can benefit from, moving to the more admin/developer targeted ones.&lt;/p&gt;
+&lt;div class="info-hint"&gt;When CTRL is mentioned in a shortcut or click action, use CMD when on a Mac.&lt;/div&gt;
+&lt;h3 id="buildlistfilter"&gt;Build list filter&lt;/h3&gt;
+&lt;p&gt;Via CTRL-Click, you can build a list filter&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/formlabelclick.png" alt="CTRL-Click labels to build a  filter"&gt;
+&lt;figcaption&gt;
+&lt;p&gt;CTRL-Click labels to build a filter&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;In this example we clicked on Category, Assignment Group, Subcategory and Channel. The Filter is built with the current values.&lt;br&gt;Clicking the link opens a new tab with that filter, and pins the filter, so it is easy to adjust.&lt;br&gt;Note that a CTRL-Click in the gray header makes a filter: &lt;em&gt;Sys ID = [record sys_id]&lt;/em&gt; This is an easy way to open the current record in list view.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/formlabelclick2.png" alt="Result from list filter"&gt;
+&lt;figcaption&gt;
+&lt;p&gt;Result from list filter&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;This feature is both useful for agents, and developers, when you need inspiration, for example, for a query BR.&lt;/p&gt;
+&lt;p&gt;To build a filter to open the current record in list view, you can CTRL-Click empty space in the grey header bar.&lt;/p&gt;
+&lt;div class="info-hint"&gt;Bonus tips worth mentioning:&lt;br&gt;A double click in the header bar is a quick wat to reload the form.&lt;br&gt;A double click on a reference icon direct opens the reocrd in a new tab.&lt;/div&gt;
+&lt;h3 id="keyboardshortcuts"&gt;&lt;strong&gt;Keyboard shortcuts&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;Shortcut added to forms are&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;CTRL-S To save the record&lt;/li&gt;
+&lt;li&gt;CTRL-SHIFT-S Insert and stay record (only when supported by form)&lt;/li&gt;
+&lt;li&gt;CTRL-] Next record (when available)&lt;/li&gt;
+&lt;li&gt;CTRL-[ Previous record (when available)&lt;/li&gt;
+&lt;li&gt;CTRL-V Paste Image (see next section)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="pastescreenshots"&gt;Paste screenshots&lt;/h3&gt;
+&lt;p&gt;Adding a screenshot can is a bit cumbersome. Saving it on local disk, open the dialog and uploading.&lt;br&gt;With SN Utils, you can immediate upload it by pasting it via CTRL-V. Just be sure you have the setting enabled in the popup. Create a screenshot and try it!&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/paste1.png" alt="Paste Image"&gt;
+&lt;figcaption&gt;
+&lt;p&gt;Paste Screenshot&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;A unique filename based on the timestamp is automatically added. You can change the name from the preview if you like.&lt;/p&gt;
+&lt;p&gt;If you have an Activity stream on your form, it should immediately show there as well.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/paste2.png" alt="Activity stream"&gt;
+&lt;figcaption&gt;
+&lt;p&gt;Activity stream&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;Note that this also works when viewing records in a workspace.&lt;/p&gt;
+&lt;h3 id="whoeditedthis"&gt;Who edited this&lt;/h3&gt;
+&lt;p&gt;Similar to a list where we added the columns for more insight, you often want to know the metadata about a record, like who and when it was created or edited. In particular, for metadata records like a BR or Script Include.&lt;/p&gt;
+&lt;p&gt;Let's first open the CreatorConUtils Script Include. Tip: use &lt;code&gt;/si creatorcon&lt;/code&gt; right arrow.&lt;/p&gt;
+&lt;p&gt;On every record in ServiceNow, you will see the question mark (1) added by SN Utils (Unless when you disabled UI elements). Click this icon.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/whoedited.png" alt="Who the heck edited.."&gt;
+&lt;figcaption&gt;
+&lt;p&gt;Who the heck edited..&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;ol start="2"&gt;
+&lt;li&gt;On top, you will see the table and Sys ID&lt;/li&gt;
+&lt;li&gt;You will see a block with created and updated information, as well as the number of updates. For Metadata, it also shows the scope.&lt;/li&gt;
+&lt;li&gt;On the bottom you see some hints and relevant prefilled slash commands. Give them a try!&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id="viewdata"&gt;View data&lt;/h3&gt;
+&lt;p&gt;View data is what I call a supercharged Show XML. It is accessible via:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Slash command &lt;code&gt;/vd&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Double-click on the Question mark Icon in the header bar&lt;/li&gt;
+&lt;li&gt;Open same view inside the extension popup instead of new tab (maybe removed)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Besides on a form, it may work on other places as well, like in a Flow Designer flow.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/viewdata.png" alt=""&gt;
+&lt;figcaption&gt;
+&lt;p&gt;View data&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;It offers the following&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Basic record information and link&lt;/li&gt;
+&lt;li&gt;Search field&lt;/li&gt;
+&lt;li&gt;Option to hide empty rows&lt;/li&gt;
+&lt;li&gt;Additional info compared to show XML like field name and display value&lt;/li&gt;
+&lt;li&gt;Copy button, to allow copy data to, i.e. Excel (not on screenshot)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id="doubleclicktovieweditvalue"&gt;Double click to view / edit value&lt;/h3&gt;
+&lt;p&gt;Another trick with the label, when double-clicking a label it will show a prompt with the current value and field details.&lt;/p&gt;
+&lt;p&gt;Try by clicking on a choice field label (1). You will see details of the field, like field type, as well as the available values. You can manually update the value (3) and it will update in the form.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/dblclickedit.png" alt="Edit form value via label double click"&gt;
+&lt;figcaption&gt;
+&lt;p&gt;Edit form value via label double click&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;Furthermore, you can do this for read-only fields and other field types as well. &lt;br&gt;Try for example to change the caller field to Sys ID to: &lt;code&gt;5137153cc611227c000bbd1bd8cd2005&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Note that if you try this on an instance where you don't have Admin role, you will only see an alert, you can not edit the value in that case.&lt;/p&gt;
+&lt;div class="info-hint"&gt;SN Utils always interacts with the logged-in user permission, so it is not possible to override that are checked server-side (i.e. ACLs Data policy) An additional guard is a check if a user is an Admin or Impersonating. Otherwise, some features are blocked.&lt;/div&gt;
+&lt;h3 id="technicalnamesbasics"&gt;Technical Names Basics&lt;/h3&gt;
+&lt;p&gt;We already got to know Technical Names in the List section. Let's pick up where we left and open a random incident. (Why not via &lt;code&gt;/incident -r&lt;/code&gt;)&lt;/p&gt;
+&lt;p&gt;The basics are the same as in a list:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Table name next to label, you can also identify fields in different scopes easy (5)&lt;/li&gt;
+&lt;li&gt;Names next to label to see dot walked and other scope fields.&lt;/li&gt;
+&lt;li&gt;Choice values next to choice labels&lt;/li&gt;
+&lt;li&gt;View name in top (if not default view)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/formtn1.png" alt="Technical Names for Forms"&gt;
+&lt;figcaption&gt;
+&lt;p&gt;Technical Names for Forms&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;Another adjustment in the screenshot is converting list (watch list) values to hyperlinks to the underlying record, as well as a red x to remove the value. This feature works independent of the technical names function, however, good to note!&lt;/p&gt;
+&lt;div align="left"&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/rainondns.jpg" alt="Years of rain on the DNS server!" width="375"&gt;
+&lt;figcaption&gt;
+&lt;p&gt;Years of rain on the DNS server!&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;
+&lt;h3 id="technicalnamesadvancedfeatures"&gt;Technical Names Advanced features&lt;/h3&gt;
+&lt;p&gt;Building on the above screenshot we see a few more things, specific to forms&lt;/p&gt;
+&lt;ol start="5"&gt;
+&lt;li&gt;Depending on the field type, the field label may be a hyperlink. Hover over it to know what the link does. For example:&lt;/li&gt;
+&lt;li&gt;Reference field / list link to the underlying record or list&lt;/li&gt;
+&lt;li&gt;Translatable field link to the available translations&lt;/li&gt;
+&lt;li&gt;The ? Behind UI action link direct to the UI action or show the sys_id on shift click.&lt;/li&gt;
+&lt;li&gt;Added links in the header bar&lt;/li&gt;
+&lt;li&gt;Scratchpad: This shows the scratchpad JSON in an info message&lt;/li&gt;
+&lt;li&gt;table fields: Show the fields per extended table and if they ar on the form, and visible&lt;/li&gt;
+&lt;li&gt;toggle label: Just try :)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/formtn2.png" alt="Technical Names Info messages"&gt;
+&lt;figcaption&gt;
+&lt;p&gt;Technical Names Info messages&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;ol start="8"&gt;
+&lt;li&gt;Last to mention in this section is related lists. For normal related lists, you will see the table name, however scripted relations show a hyperlink to the underlying sys_relationship record.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/formtn3.png" alt="Related Lists"&gt;
+&lt;figcaption&gt;
+&lt;p&gt;Related Lists&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h3 id="switchscope"&gt;Switch Scope&lt;/h3&gt;
+&lt;p&gt;When you open a metadata record in a different scope, instead of a one-off edit, you can switch scope with one click.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/formscope.png" alt=""&gt;
+&lt;figcaption&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h3 id="tablespecificadditions"&gt;Table specific additions&lt;/h3&gt;
+&lt;p&gt;There are 2 enhancements that only apply to a specific table. They are not applied when you choose to enable the don't apply UI Enhancements setting.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Tables (sys_db_object) - Add a Link that looks like a UI action that opens the collection dictionary entry for the current table&lt;/li&gt;
+&lt;li&gt;In PA Formula Indicators (pa_indicators) - Add a list of clickable links to the used indicators in the formula&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/formspecial.png" alt="Special action for sys_db_object and pa_inicators"&gt;
+&lt;figcaption&gt;
+&lt;p&gt;Special action for sys_db_object and pa_indicators&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h3 id="fullscreenmonacoeditor"&gt;Full screen Monaco editor&lt;/h3&gt;
+&lt;p&gt;When the setting &lt;em&gt;Enable Code Editor buttons (Monaco Code Editor)&lt;/em&gt; is enabled, you can open a full screen editor for all code fields (more about the other icon in the sn-scriptsync section)&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/formmonaco.png" alt="Full screen Monaco editor"&gt;
+&lt;figcaption&gt;
+&lt;p&gt;Full screen Monaco editor&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h3 id="atatchmentpreview"&gt;Attachment preview *new*&lt;/h3&gt;
+&lt;p&gt;If the record has attachments a little magnify glass is shown, you can easily preview many file types, that would otherwise be downloaded.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/formattachment.png" alt="Attachments preview"&gt;
+&lt;figcaption&gt;
+&lt;p&gt;Attachment preview&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h3 id="atatchmentpreview"&gt;Version popup *new*&lt;/h3&gt;
+&lt;p&gt;If a metdata form does not have the Versions related list, SN Utils adds a link, looking like a UI Action, that will open a modal with the versions. This prevents having to midify the form and add the related list.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab202/versionslink.gif" alt="Versions modal"&gt;
+&lt;figcaption&gt;
+&lt;p&gt;Versions modal&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji/&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;202&lt;/order&gt;
+        &lt;parent display_value="Lab 2 - List, Forms and other UIs"&gt;0045f250eb8ece107c4cfde5bad0cd61&lt;/parent&gt;
+        &lt;request_feedback&gt;true&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:40&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;a445f250eb8ece107c4cfde5bad0cd62&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;7&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;2.02 Forms&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>24a7e24b3b64b2504731dc50b5e45a02</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>2.02 Forms</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_24a7e24b3b64b2504731dc50b5e45a02</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:42</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

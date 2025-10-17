@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_snc_sn_utils_cc2.CreatorConUtils</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Only meant to demonstrate some SN Utils functions :)&#13;
+Here it's in a scope</description>
+        <mobile_callable>false</mobile_callable>
+        <name>CreatorConUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var CreatorConUtils = Class.create();
+CreatorConUtils.prototype = {
+    initialize: function() {},
+
+    doNothing: function() {
+        return "I hope you did hit CTRL/CMD -S to save this record :)";
+    },
+
+    countMetaData: function() {
+        var classes = gs.getProperty('x_snc_sn_utils_ass.snutils_class_names');
+        var metadataAggr = new GlideAggregate('sys_metadata');
+        metadataAggr.addQuery('sys_class_name', 'IN', classes);
+        metadataAggr.addAggregate('COUNT');
+        metadataAggr.query();
+        
+        var count = 0;
+        if (metadataAggr.next()) {
+            count = metadataAggr.getAggregate('COUNT');
+        }
+        return count;
+    },
+
+    getScriptIncludeInfo: function() {
+        var scriptInclude = new GlideRecord('sys_script_include');
+        scriptInclude.addQuery('sys_id', 'fbb660ed4f913b409881c5c18110c760');
+        scriptInclude.query();
+        
+        if (!scriptInclude.next()) {
+            return;
+        }
+
+        var fields = [
+            'client_callable', 'access', 'api_name', 'caller_access',
+            'name', 'active', 'description', 'sys_scope', 'sys_policy'
+        ];
+        
+        fields.forEach(function(field) {
+            gs.info(field + ': ' + scriptInclude.getValue(field));
+        });
+    },
+
+    type: 'CreatorConUtils'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>fred.luddy</sys_created_by>
+        <sys_created_on>2024-03-31 13:37:25</sys_created_on>
+        <sys_id>03a6351deb590a507c4cfde5bad0cd1c</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>CreatorConUtils</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_script_include_03a6351deb590a507c4cfde5bad0cd1c</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2024-12-06 14:18:18</sys_updated_on>
+    </sys_script_include>
+</record_update>

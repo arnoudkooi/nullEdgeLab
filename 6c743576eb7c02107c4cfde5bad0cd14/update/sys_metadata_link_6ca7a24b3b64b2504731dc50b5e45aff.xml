@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>9e45f250eb8ece107c4cfde5bad0cdf3</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+		
+		&lt;h1 id="yourstories"&gt;&lt;img src="600.svg" alt="emoji" /&gt;Your stories&lt;/h1&gt;
+&lt;p&gt;Let's close off in a social way. Share your stories ask questions, connect&lt;/p&gt;
+&lt;p&gt;Now it's time to share your stories and ask questions.&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab600/wantyou.jpeg" alt="We need your interaction!" width="375"&gt;&lt;figcaption&gt;&lt;p&gt;We need your interaction!&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;h3 id="examplecustomcommands"&gt;Example custom commands&lt;/h3&gt;
+&lt;p&gt;Check &lt;a href="https://gist.github.com/arnoudkooi/a11e5448fa8efa1d271b3c3c49ba291e" target="_blank"&gt;these cool commands&lt;/a&gt;, shared as part of the "call for content"&lt;br&gt;If you have something similar, please share!&lt;/p&gt;
+&lt;p&gt;Your and others snippets and resources be added to &lt;a href="https://gist.github.com/arnoudkooi/5a57b5b50d83f4e61e2436a313649157" target="_blank"&gt;this Gist&lt;/a&gt;.&lt;/p&gt;
+&lt;h3 id="reminder"&gt;Reminder&lt;/h3&gt;
+&lt;p&gt;Do please &lt;strong&gt;rate the session in the events app&lt;/strong&gt; and get social!&lt;/p&gt;
+&lt;p&gt;If you have given feedback on your student instance, don't forget to download your souvenir!&lt;/p&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji&gt;&amp;amp;#x1F913; &lt;/emoji&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;600&lt;/order&gt;
+        &lt;parent/&gt;
+        &lt;request_feedback&gt;false&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:48&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;9e45f250eb8ece107c4cfde5bad0cdf3&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;Your stories&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>6ca7a24b3b64b2504731dc50b5e45aff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Your stories</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_6ca7a24b3b64b2504731dc50b5e45aff</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:42</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

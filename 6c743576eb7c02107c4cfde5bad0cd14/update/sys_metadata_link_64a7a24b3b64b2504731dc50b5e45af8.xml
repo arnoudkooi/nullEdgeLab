@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>7045f250eb8ece107c4cfde5bad0cd63</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+		
+		&lt;h1 id="203otheruis"&gt;&lt;img src="200.svg" alt="emoji" /&gt;2.03 Other UIs&lt;/h1&gt;
+&lt;p&gt;Besides Lists and Forms, there are a bunch of other pages or UIs where SN Utils can be of use. Let's check the most important ones.&lt;/p&gt;
+&lt;h3 id="nextexperienceheader"&gt;Next Experience Header&lt;/h3&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab203/nextheader.png" alt="Next Header"&gt;&lt;figcaption&gt;&lt;p&gt;Next Header&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Most user probably know this one. SN Utils can add the pickers in the header (1), like it was possible in UI16, without taking extra screen real estate. Another minor feature is double click to a group (2) like All or Favorites to pin it.&lt;/p&gt;
+&lt;p&gt;A few points about the Pickers&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Must be enabled in settings: &lt;em&gt;Show (Next UI) or Enhance (UI16) Application and Updateset picker at page load.&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;When clicking the search icon, search will show and pickers are hidden&lt;/li&gt;
+&lt;li&gt;Also add domain and encryption context pickers if applicable in your instance&lt;/li&gt;
+&lt;li&gt;Items are clickable and open underlying search&lt;/li&gt;
+&lt;li&gt;CTRL-Click / CMD-Click to activate matching slash command&lt;/li&gt;
+&lt;li&gt;Additional setting available to add (ugly) warning when default update set is active.&lt;/li&gt;
+&lt;li&gt;Immediate sync changes to other tabs in same session&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="nextexperienceworkspaces"&gt;Next Experience Workspaces&lt;/h3&gt;
+&lt;p&gt;At this point the features added to Next Experience are limited, expect more in the future. In lists, the following is added.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab203/nextworkspace1.png" alt="Workspace Lists"&gt;&lt;figcaption&gt;&lt;p&gt;Workspace Lists Tennical Names additions&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;ol&gt;
+&lt;li&gt;Activate Technical Names to add a filter to the list overview&lt;/li&gt;
+&lt;li&gt;Names are Shown behind labels&lt;/li&gt;
+&lt;li&gt;An icon is shown on a list to view/modify the encoded query&lt;/li&gt;
+&lt;li&gt;A link is added to open the same table including view and filter in a classic list&lt;/li&gt;
+&lt;li&gt;Table name is shown&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;On forms, the additions linked to Technical Names are:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Link with tablename - view, this opens the form is classic UI&lt;/li&gt;
+&lt;li&gt;Small link to refresh the form&lt;/li&gt;
+&lt;li&gt;Button to dump variables to the console and instantiate g_form variable for debugging.&amp;#x20;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab203/nextworkspace2.png" alt="Form in Workspace" width="375"&gt;&lt;figcaption&gt;&lt;p&gt;Form in Workspace&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;Other additions to Technical Names are work in progress!&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab203/nextworkspace3.png" alt="Dumped variables after link click" width="375"&gt;&lt;figcaption&gt;&lt;p&gt;Dumped variables after link click&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;div class="info-hint"&gt;
+In Next Experience everything is loaded async. For that reason showing Technical Names does not work in Next Experience UI's like Workspaces.
+&lt;/div&gt;
+&lt;h3 id="backgroundscript"&gt;Background Script&lt;/h3&gt;
+&lt;p&gt;Since a few years, SN Utils can add the Monaco code editor to Background Scripts.&lt;br&gt;Starting in Washington, this is an out of box feature, however, there are still improvements being done in Washington. There is a separate setting to enable this: &lt;em&gt;Enhance Background Script Editor&lt;/em&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab203/bgscript.png" alt="Enhanced Background script"&gt;&lt;figcaption&gt;&lt;p&gt;Enhanced Background script&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;The enhancement are&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;A (draggable) split screen. This makes sure the result are displayed on the same page&lt;/li&gt;
+&lt;li&gt;A button to download the script output as a text file&lt;/li&gt;
+&lt;li&gt;Direct link to sys_script_execution_history table. During script execution, a link to cancel the transaction is visible.&lt;/li&gt;
+&lt;li&gt;Script execution can be triggered with CTRL-Enter (CMD-Enter on Mac)&lt;/li&gt;
+&lt;li&gt;Context menu to toggle some options or trigger searches.&lt;/li&gt;
+&lt;li&gt;Title shows state of script running: ⚪ Waiting, ]]&gt;🔴&lt;![CDATA[ Script running, ]]&gt;🟢&lt;![CDATA[ Script finished.&lt;/li&gt;
+&lt;li&gt;Rather subtle, but a bit of margin is added to the page. (did you spot it?).&lt;/li&gt;
+&lt;li&gt;When opening the page with URL parameter content, the script is prefilled with the value of that parameter. Slash commands &lt;code&gt;/bgc&lt;/code&gt; (current record) and &lt;code&gt;/bgl&lt;/code&gt; (list) use this feature.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id="studio"&gt;Studio&lt;/h3&gt;
+&lt;p&gt;The good old studio (open it via &lt;code&gt;/st&lt;/code&gt;) out of the box does not have a search for the metadata in your scope. With SN Utils, you do!&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab203/studiosearch.png" alt="Search added by SN Utils" width="375"&gt;&lt;figcaption&gt;&lt;p&gt;Search added by SN Utils&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;My &lt;a href="https://github.com/arnoudkooi/ServiceNow-Utils/issues/58" target="_blank"&gt;favorite GitHub Issue&lt;/a&gt; is related to this ;-)&lt;/p&gt;
+&lt;h3 id="serviceportals"&gt;Service Portals&lt;/h3&gt;
+&lt;p&gt;To check out the portal feature, first run this slash command&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;/tab esc?id=sc_cat_item&amp;amp;sys_id=1e01f08ac0a801070187b08d81c0845c&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;You should now have a sample catalog item open. It may not be a surprise that after triggering &lt;code&gt;/tn&lt;/code&gt; you will see the variable names behind the labels.&lt;/p&gt;
+&lt;p&gt;Now you can run the command &lt;code&gt;/rnd -a&lt;/code&gt; This command will try to fill all variables with random values, making it easier to test. The -a flag makes sure it tries to fill all fields, without that only mandatory fields get filled.&lt;br&gt;If there are dependencies, the command will rerun a few times, trying to fill all fields.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab203/portalrnd.png" alt="/rnd on catalog item, I love it ;)"&gt;&lt;figcaption&gt;&lt;p&gt;/rnd on catalog item, I love it ;)&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji/&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;203&lt;/order&gt;
+        &lt;parent display_value="Lab 2 - List, Forms and other UIs"&gt;0045f250eb8ece107c4cfde5bad0cd61&lt;/parent&gt;
+        &lt;request_feedback&gt;true&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:41&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;7045f250eb8ece107c4cfde5bad0cd63&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;2.03 Other UIs&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:42</sys_created_on>
+        <sys_id>64a7a24b3b64b2504731dc50b5e45af8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>2.03 Other UIs</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_64a7a24b3b64b2504731dc50b5e45af8</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:42</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>

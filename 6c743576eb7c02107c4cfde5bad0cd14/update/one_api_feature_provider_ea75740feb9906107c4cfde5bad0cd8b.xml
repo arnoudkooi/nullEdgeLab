@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="one_api_feature_provider">
+    <one_api_feature_provider action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <feature display_value="1dbdf571fc387110f87736513ef7b2af">9e75740feb9906107c4cfde5bad0cd86</feature>
+        <feature_service display_value="OneExtendGenericProvider">5233278353111110c271ddeeff7b129b</feature_service>
+        <feature_service_factory><![CDATA[(function() { return new global.OneExtendGenericProvider(); })()]]></feature_service_factory>
+        <name>Form Autocomplete provider</name>
+        <short_description>Auto Generated </short_description>
+        <sys_class_name>one_api_feature_provider</sys_class_name>
+        <sys_created_by>fred.luddy</sys_created_by>
+        <sys_created_on>2024-04-05 19:21:34</sys_created_on>
+        <sys_id>ea75740feb9906107c4cfde5bad0cd8b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Form Autocomplete provider</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>one_api_feature_provider_ea75740feb9906107c4cfde5bad0cd8b</sys_update_name>
+        <sys_updated_by>fred.luddy</sys_updated_by>
+        <sys_updated_on>2024-04-05 19:21:34</sys_updated_on>
+        <type>script</type>
+        <type_document display_value="SOWTaskIntelligenceAjaxHelper">2e0e7d71fc387110f87736513ef7b26e</type_document>
+    </one_api_feature_provider>
+</record_update>

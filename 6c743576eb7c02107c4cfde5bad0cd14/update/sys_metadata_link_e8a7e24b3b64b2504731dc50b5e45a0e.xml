@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>fd45f250eb8ece107c4cfde5bad0cd66</documentkey>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="x_snc_sn_utils_cc2_did_you_know"&gt;
+    &lt;x_snc_sn_utils_cc2_did_you_know action="INSERT_OR_UPDATE"&gt;
+        &lt;content&gt;&lt;![CDATA[&lt;style&gt;
+		.info-hint {
+			padding: 15px 15px 15px 45px;
+			margin: 20px 0;
+			width: 100%;
+			color: rgba(0, 0, 0, 0.8);
+			background-color: #f5f7f9;
+			border-left: 5px solid #307f98;
+			background-image: url(i.svg);
+			background-position: 10px center;
+			border-radius: 4px;
+			background-repeat: no-repeat;
+			background-size: 18px;
+		}
+
+		figure {
+			margin: 10px 0;
+			width: fit-content;
+		}
+		
+		h1 {
+			font-size: 1.7em;
+    		line-height: 2em;
+		}
+
+		h1 img{
+			width: 24px;
+    		margin-right: 9px;
+		}
+
+		img {
+			max-width:98%;
+		}
+
+		figcaption{
+			font-size: 0.7rem;
+			text-align:center;
+			opacity:0.7;
+			margin-top: -10px;
+		}
+
+		code {
+			background-color: #e5e5e5;
+			color: #181826;
+		}
+
+		&lt;/style&gt;
+		
+		&lt;h1 id="303utilitycommands"&gt;&lt;img src="300.svg" alt="emoji" /&gt;3.03 Utility commands&lt;/h1&gt;
+&lt;p&gt;In this section, we will cover other scripted or utility functions.&lt;/p&gt;
+&lt;h3 id="saswitchapplication"&gt;/sa Switch Application&lt;/h3&gt;
+&lt;p&gt;The &lt;code&gt;/sa&lt;/code&gt; command is used to switch application scope.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab303/slashsa.png" alt="Switch Application scope"&gt;&lt;figcaption&gt;&lt;p&gt;Switch Application scope&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;When the command is executed without an argument, it will show the last 10 scopes the user has used on that instance. With an argument, it searches the scope name and id.&lt;br&gt;As usual, you can navigate either by typing in the number (hit SHIFT first if numbers are inactive)&lt;/p&gt;
+&lt;p&gt;The following work similar, except for searching last 10 results&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;/su&lt;/code&gt; - Switch Update set \&lt;name&gt; (searches update sets in active scope)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/sd&lt;/code&gt; - Switch domain \&lt;name&gt; (only in domain separated instances)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="impunimpimpersonate"&gt;/imp /unimp Impersonate&lt;/h3&gt;
+&lt;p&gt;Similar to previous section, you can impersonate a user using the /imp command&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab303/slashimp.png" alt="Impersonating a user"&gt;&lt;figcaption&gt;&lt;p&gt;Impersonating a user&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;The concept is the same, without argument the last impersonations, or add the (user)name to search.&lt;/p&gt;
+&lt;p&gt;While you are impersonating, you can either use the &lt;code&gt;/imp&lt;/code&gt; command again, or use &lt;code&gt;/unimp&lt;/code&gt; to stop the impersonation.&lt;/p&gt;
+&lt;h3 id="elevelevaterole"&gt;/elev Elevate role&lt;/h3&gt;
+&lt;p&gt;Without an argument, the &lt;code&gt;/elev&lt;/code&gt; command toggles the security_admin role. You can apply the command with another elevated role to toggle that role.&lt;/p&gt;
+&lt;p&gt;The page will do a reload after the commands is executed.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab303/slashelev.png" alt="elevate role"&gt;&lt;figcaption&gt;&lt;p&gt;Elevate role&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3 id="langswitchlanguage"&gt;/lang Switch language&lt;/h3&gt;
+&lt;p&gt;With the &lt;code&gt;/lang&lt;/code&gt; command, you can switch to a language by adding the 2-letter code for it as an argument, for example &lt;code&gt;/lang nl&lt;/code&gt; for Dutch, for your current session. If you apply a code that is not installed on the instance, the language will not change.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab303/slashlang.png" alt="Switch language"&gt;&lt;figcaption&gt;&lt;p&gt;If it ain't Dutch, it ain't much!&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3 id="tabenvnewtabs"&gt;/tab /env New tabs&lt;/h3&gt;
+&lt;p&gt;A simple commands to open a new tab of the same instance is &lt;code&gt;/tab&lt;/code&gt; with &lt;code&gt;/tab esc&lt;/code&gt; it would open the Employee Center Portal.&lt;/p&gt;
+&lt;p&gt;The &lt;code&gt;/env &amp;lt;instancename&amp;gt;&lt;/code&gt; opens the exact same URL in the specified instance. Without an argument, &lt;code&gt;/env&lt;/code&gt; opens a copy of the current page in the same instance.&lt;/p&gt;
+&lt;h3 id="poppopinpopoutnextexperiencex20"&gt;/pop Popin Popout Next Experience&amp;#x20;&lt;/h3&gt;
+&lt;p&gt;An oldtimer function is the /pop command. This is only relevant if you don't enable the setting: &lt;em&gt;Always show top navigation&lt;/em&gt;&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab303/slashalways.png" alt="Enabling lises /pop function" width="188"&gt;&lt;figcaption&gt;&lt;p&gt;Enabling lises /pop function&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab303/slashpop.png" alt=""&gt;&lt;figcaption&gt;&lt;p&gt;Without and with Next Experience&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;The &lt;code&gt;/pop&lt;/code&gt; command will depending on the current state of the page add or remove the "Top navigation", like in above screenshot.&lt;/p&gt;
+&lt;h3 id="rndrandomvalues"&gt;/rnd Random values&lt;/h3&gt;
+&lt;p&gt;Command /rnd can be used to try and fill random values in the mandatory fields, for testing. Prerequistite is that it needs to be able to&amp;#x20;&lt;/p&gt;
+&lt;h3 id="clsclearlocalstorage"&gt;/cls Clear Local Storage&lt;/h3&gt;
+&lt;p&gt;The command &lt;code&gt;/cls&lt;/code&gt; can be part of your debugging toolkit, just like running cache.do. For example, when your menu is not updated, or you're missing a new table in a table list. Try &lt;code&gt;/cls&lt;/code&gt; and reload the page. This command clears the browsers local storage.&lt;/p&gt;
+&lt;h3 id="diff1diff2diffenvdiffeditor"&gt;/diff1 /diff2 /diffenv Diff editor.&lt;/h3&gt;
+&lt;p&gt;We can compare 2 records with the &lt;code&gt;/diff1&lt;/code&gt; and &lt;code&gt;/diff2&lt;/code&gt; editor&lt;/p&gt;
+&lt;p&gt;To try this, search for &lt;code&gt;/si creatorconutils&lt;/code&gt;  Open both results in a separate new tab.&lt;/p&gt;
+&lt;div align="left"&gt;
+
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab303/slashdiff1.png" alt="Search creatorconutils" width="348"&gt;&lt;figcaption&gt;&lt;p&gt;Search creatorconutils&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;p&gt;To use the command:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Go to tab with &lt;code&gt;CreatorConUtils&lt;/code&gt; and run /diff1 (new tab will open)&lt;/li&gt;
+&lt;li&gt;Go to tab with &lt;code&gt;FredsCreatorConUtils&lt;/code&gt; and run /diff2&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img src="https://storage.googleapis.com/snutilscc/lab303/slashdifftab.png" alt="Diff tab"&gt;&lt;figcaption&gt;&lt;p&gt;Diff tab&lt;/p&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Note, you can do this with different instances as well, as long as you are logged in to both instances.&amp;#x20;&lt;/p&gt;
+&lt;p&gt;To make cross instance comparing easier, you can use command &lt;code&gt;/diffenv instancename&lt;/code&gt;&amp;#x20;&lt;/p&gt;
+&lt;div class="info-hint"&gt;
+If you would do this often with a specific instance, you can create a custom nested command, as explained in the custom slash command section
+&lt;/div&gt;]]&gt;&lt;/content&gt;
+        &lt;emoji/&gt;
+        &lt;feedback/&gt;
+        &lt;order&gt;303&lt;/order&gt;
+        &lt;parent display_value="Lab 3 - Slash command"&gt;c545f250eb8ece107c4cfde5bad0cd64&lt;/parent&gt;
+        &lt;request_feedback&gt;true&lt;/request_feedback&gt;
+        &lt;score_knowledge/&gt;
+        &lt;score_value/&gt;
+        &lt;snippet/&gt;
+        &lt;state&gt;new&lt;/state&gt;
+        &lt;sys_created_by&gt;Arnoud.Kooi&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2024-05-04 22:23:45&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;fd45f250eb8ece107c4cfde5bad0cd66&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;
+        &lt;sys_updated_by&gt;Arnoud.Kooi&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-10-17 07:47:41&lt;/sys_updated_on&gt;
+        &lt;title&gt;3.03 Utility commands&lt;/title&gt;
+    &lt;/x_snc_sn_utils_cc2_did_you_know&gt;
+&lt;/record_update&gt;
+</payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>Arnoud.Kooi</sys_created_by>
+        <sys_created_on>2025-10-17 09:26:43</sys_created_on>
+        <sys_id>e8a7e24b3b64b2504731dc50b5e45a0e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>3.03 Utility commands</sys_name>
+        <sys_package display_value="SN Utils Labguide" source="x_snc_sn_utils_cc2">6c743576eb7c02107c4cfde5bad0cd14</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Utils Labguide">6c743576eb7c02107c4cfde5bad0cd14</sys_scope>
+        <sys_update_name>sys_metadata_link_e8a7e24b3b64b2504731dc50b5e45a0e</sys_update_name>
+        <sys_updated_by>Arnoud.Kooi</sys_updated_by>
+        <sys_updated_on>2025-10-17 09:26:43</sys_updated_on>
+        <tablename>x_snc_sn_utils_cc2_did_you_know</tablename>
+    </sys_metadata_link>
+</record_update>
